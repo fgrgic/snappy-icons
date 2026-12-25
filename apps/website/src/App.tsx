@@ -58,7 +58,7 @@ export const App = () => {
   return (
     <>
       <header>
-        <a className='brand' href='/' onClick={navigate}><Snap size={48} strokeWidth={4} />snappy icons</a>
+        <a className='brand' href='/' onClick={navigate}><Snap size={48} />snappy icons</a>
         <div
           className='top'
           onKeyDown={(event) => {

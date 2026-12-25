@@ -1,5 +1,5 @@
-import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
 import ts from 'typescript';
 
 const geometry = {
@@ -12,6 +12,9 @@ const common = [
   'fill', 'stroke', 'stroke-width', 'stroke-linecap', 'stroke-linejoin',
   'fill-rule', 'clip-rule', 'transform', 'opacity',
 ];
+// The renderers set these for every icon.
+const inherited = ['stroke-width', 'stroke-linecap', 'stroke-linejoin'];
+const reservedNames = ['Snappy', 'SnappyProps', 'IconProps', 'IconName'];
 
 function attributes(source, allowed) {
   const props = new Map();
@@ -28,7 +31,7 @@ function attributes(source, allowed) {
   return props;
 }
 
-export function renderSvg(source) {
+export function parseSvg(source) {
   const root = /^<svg\b([^>]*)>([\s\S]*)<\/svg>$/.exec(source.trim());
   if (!root) throw Error('Expected one svg element');
   const attrs = attributes(root[1],
@@ -39,7 +42,7 @@ export function renderSvg(source) {
   }
 
   let body = root[2].trim();
-  const children = [];
+  const shapes = [];
   while (body) {
     const match = /^<(\w+)([^<>]*)\/>/.exec(body);
     if (!match || !Object.hasOwn(geometry, match[1])) {
@@ -67,26 +70,29 @@ export function renderSvg(source) {
         throw Error(`Invalid ${key}`);
       }
     }
-    const component = shape[0].toUpperCase() + shape.slice(1);
-    const fields = [...props].map(([key, value]) => {
-      const prop = key.replace(/-([a-z])/g, (_, c) => c.toUpperCase());
-      return `${prop}='${value}'`;
-    });
-    const line = `        <${component} ${fields.join(' ')} />`;
-    children.push(line.length <= 80 ? line :
-      `        <${component}\n          ${fields.join('\n          ')}\n        />`);
+    const fields = [...props]
+      .filter(([key]) => !inherited.includes(key))
+      .map(([key, value]) => [key.replace(/-([a-z])/g, (_, c) => c.toUpperCase()), value]);
+    shapes.push([shape, Object.fromEntries(fields)]);
     body = body.slice(tag.length).trim();
   }
-  if (!children.length) throw Error('Empty svg');
-  return `      <Svg width='24' height='24' viewBox='0 0 24 24' fill='none'>
-${children.join('\n')}
-      </Svg>`;
+  if (!shapes.length) throw Error('Empty svg');
+  return shapes;
 }
 
-function quote(value) {
-  if (typeof value !== 'string') throw Error('Expected a string');
-  const escaped = JSON.stringify(value).slice(1, -1).replaceAll("'", "\\'");
-  return `'${escaped}'`;
+export function componentName(name) {
+  return name.replace(/(?:^|-)([a-z0-9])/g, (_, c) => c.toUpperCase());
+}
+
+function validateMetadata(meta) {
+  if (!meta || typeof meta !== 'object' || Array.isArray(meta) ||
+      Object.keys(meta).some(key => !['keywords', 'description'].includes(key))) {
+    throw Error('Invalid metadata');
+  }
+  const { keywords = [], description = '' } = meta;
+  if (!Array.isArray(keywords) || [...keywords, description].some(value => typeof value !== 'string')) {
+    throw Error('Invalid metadata');
+  }
 }
 
 export function generate(dir) {
@@ -107,45 +113,71 @@ export function generate(dir) {
     if (!/^[a-z][a-z0-9]*(?:-[a-z0-9]+)*\.svg$/.test(file)) throw Error(`Invalid filename: ${file}`);
     if (!Object.hasOwn(metadata, file.slice(0, -4))) throw Error(`${file}: missing metadata entry`);
   }
-  const entries = Object.entries(metadata).map(([name, meta]) => {
+  const components = new Map(reservedNames.map(name => [name, 'a package export']));
+  const icons = Object.entries(metadata).map(([name, meta]) => {
     const file = name + '.svg';
     if (!files.includes(file)) throw Error(`metadata.json: missing ${file}`);
+    const component = componentName(name);
     try {
-      const svg = renderSvg(readFileSync(join(dir, 'icons', file), 'utf8'));
-      const lines = [`  ${name.includes('-') ? quote(name) : name}: {`, '    svg: (', svg, '    ),'];
-      if (!meta || typeof meta !== 'object' || Array.isArray(meta) ||
-          Object.keys(meta).some(key => !['keywords', 'description'].includes(key))) {
-        throw Error('Invalid metadata');
+      if (components.has(component)) {
+        throw Error(`${component} collides with ${components.get(component)}`);
       }
-      if ('keywords' in meta) {
-        const words = meta.keywords.map(quote);
-        const line = `    keywords: [${words.join(', ')}],`;
-        lines.push(line.length <= 80 ? line : `    keywords: [\n      ${words.join(',\n      ')},\n    ],`);
-      }
-      if ('description' in meta) lines.push(`    description: ${quote(meta.description)},`);
-      return [...lines, '  },'].join('\n');
+      components.set(component, file);
+      validateMetadata(meta);
+      const shapes = parseSvg(readFileSync(join(dir, 'icons', file), 'utf8'));
+      return { name, component, shapes };
     } catch (error) {
       throw Error(`${file}: ${error.message}`);
     }
   });
-  return `// Generated by bun run generate. Edit icons/ and metadata.json.
-import React from 'react';
-import Svg, { Circle, Ellipse, Path, Rect } from 'react-native-svg';
 
-import { IconConfig } from '../types';
-
-const icons = {
-${entries.join('\n')}
-};
-
-const exportIcons: Record<string, IconConfig> = icons;
-
-export { icons as tightlyTyped };
-export default exportIcons;
-`;
+  const output = new Map();
+  const emit = (path, lines) => output.set(path, lines.join('\n') + '\n');
+  emit('names.ts', [
+    `export type IconName =\n${icons.map(({ name }) => `  | '${name}'`).join('\n')};`,
+    `export const iconNames: readonly IconName[] = ${JSON.stringify(icons.map(({ name }) => name), null, 2)};`,
+  ]);
+  emit('metadata.ts', [
+    "import type { IconMetadata } from '../types.js';",
+    "import type { IconName } from './names.js';",
+    `export const iconMetadata: Readonly<Record<IconName, IconMetadata>> = ${JSON.stringify(metadata, null, 2)};`,
+  ]);
+  emit('shapes.ts', [
+    "import type { Shapes } from '../types.js';",
+    "import type { IconName } from './names.js';",
+    ...icons.map(({ name, component }) => `import ${component} from './shapes/${name}.js';`),
+    'export const shapes: Readonly<Record<IconName, Shapes>> = {',
+    ...icons.map(({ name, component }) => `  '${name}': ${component},`),
+    '};',
+  ]);
+  for (const { name, shapes } of icons) {
+    emit(`shapes/${name}.ts`, [
+      "import type { Shapes } from '../../types.js';",
+      `const shapes: Shapes = ${JSON.stringify(shapes, null, 2)};`,
+      'export default shapes;',
+    ]);
+  }
+  for (const platform of ['react', 'react-native']) {
+    emit(`${platform}/index.ts`, icons.map(({ name, component }) =>
+      `export { ${component} } from './${name}.js';`));
+    for (const { name, component } of icons) {
+      emit(`${platform}/${name}.tsx`, [
+        `import { Icon, type IconProps } from '../../${platform}/Icon.js';`,
+        `import shapes from '../shapes/${name}.js';`,
+        `export const ${component} = (props: IconProps) => <Icon {...props} shapes={shapes} />;`,
+      ]);
+    }
+  }
+  return output;
 }
 
 if (import.meta.main) {
   const dir = join(import.meta.dir, '..');
-  writeFileSync(join(dir, 'src/Snappy/svg/index.tsx'), generate(dir));
+  const target = join(dir, 'src/generated');
+  const output = generate(dir);
+  rmSync(target, { recursive: true, force: true });
+  for (const [path, contents] of output) {
+    mkdirSync(dirname(join(target, path)), { recursive: true });
+    writeFileSync(join(target, path), contents);
+  }
 }

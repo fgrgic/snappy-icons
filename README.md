@@ -2,64 +2,114 @@
 
 # Snappy Icons
 
-Snappy icons is a collection of more than 350 open source icons designed on a 24x24 grid.
-The icons are designed as svgs and this package converts them to be compatible with `react-native-svg` package.
+Snappy Icons is a collection of more than 350 open source icons for React and React Native.
+The icons are designed on a 24x24 grid.
+Browse them on [snappyicons.com](https://snappyicons.com).
 
 ## Installation
 
-1. Make sure you have `react-native-svg` installed:
+React:
 
-```zsh
-yarn add react-native-svg
+```sh
+npm install snappy-icons
 ```
 
-or
+Expo:
 
-```zsh
-npm i react-native-svg
+```sh
+npx expo install snappy-icons react-native-svg
 ```
 
-2. Add this package:
-
-```zsh
-yarn add react-native-snappy
-```
-
-or
-
-```zsh
-npm i react-native-snappy
-```
-
-## Available icons
-
-The list of all the icons is available on the official website [snappyicons.com](https://snappyicons.com).
+In a bare React Native app, install both packages with npm and run `pod install`.
 
 ## Usage
 
-Icon names are formated in kebab case. E.g. to use `chevron-right` icon use:
+```tsx
+import { ChevronRight } from 'snappy-icons/react';
 
-```ts
-import Snappy from 'react-native-snappy';
-
-const App = () => {
-  return <Snappy name='chevron-right' />;
-};
+const Next = () => <ChevronRight size={24} strokeWidth={2} />;
 ```
 
-Icons can be further configured with inline props:
+Use `snappy-icons/react-native` for the same exports in React Native.
 
-```ts
-<Snappy name='chevron-right' strokeWidth={1} size={40} color='#FF6666' />
-```
+Component names are the icon names in PascalCase, so `bar-chart-2` is `BarChart2`. Rename icons that clash with other
+imports: `import { Image as ImageIcon } from 'snappy-icons/react'`.
 
 ### Props
 
-| Prop              | Description                                                          | Default  |
-| ----------------- | -------------------------------------------------------------------- | -------- |
-| **`size`**        | Rectangular size of the icon.                                        | `24`     |
-| **`color`**       | The stroke prop refers to the color outline the icon.                | `"#000"` |
-| **`strokeWidth`** | The strokeWidth prop specifies the width of the outline on the icon. | `2`      |
+| Prop              | Description                                            | Default                                  |
+| ----------------- | ------------------------------------------------------ | ---------------------------------------- |
+| **`size`**        | Width and height of the icon.                          | `24`                                     |
+| **`color`**       | Color of outlines and filled details.                  | `currentColor` on web, `#000` on native  |
+| **`strokeWidth`** | Outline width. It stays the same at every icon `size`. | `2`                                      |
+
+Other props go to the root `svg` on web and `Svg` on native. On web, refs need React 19.
+
+### Direct imports
+
+Web production builds drop unused icons. Metro keeps every icon from the main
+entry by default, so import single files in React Native to keep the bundle small:
+
+```tsx
+import { ChevronRight } from 'snappy-icons/react-native/icons/chevron-right';
+```
+
+Use `snappy-icons/react/icons/chevron-right` on web.
+
+### Dynamic names
+
+`Snappy` picks an icon by its kebab-case name:
+
+```tsx
+import { Snappy } from 'snappy-icons/react';
+import type { IconName } from 'snappy-icons';
+
+const Icon = ({ name }: { name: IconName }) => (
+  <Snappy name={name} color='tomato' />
+);
+```
+
+Unknown names render `question-circle`. `Snappy` adds every icon to your bundle:
+about 130 KB minified, or 32 KB gzipped, on web. Import icons by component when
+you know them up front.
+
+### Names and keywords
+
+The root entry has no React code. Use it to build search or pickers:
+
+```ts
+import { iconMetadata, iconNames } from 'snappy-icons';
+
+iconNames; // ['snap', 'arrow-big-down', ...]
+iconMetadata.snap; // { keywords: ['snappy', ...], description: 'Fingers snapping' }
+```
+
+### SVG files
+
+Raw files are at `snappy-icons/svg/<name>.svg`, such as `snappy-icons/svg/chevron-right.svg`.
+
+## Migrate from react-native-snappy
+
+Install `snappy-icons`, then update the imports:
+
+| react-native-snappy             | snappy-icons                                             |
+| ------------------------------- | -------------------------------------------------------- |
+| `import Snappy from`            | `import { Snappy } from 'snappy-icons/react-native'`     |
+| `snappyNameArray`               | `iconNames` from `snappy-icons`                          |
+| `SnappyIconNames`               | `IconName` from `snappy-icons`                           |
+| `allSvgIcons[name].keywords`    | `iconMetadata[name].keywords` from `snappy-icons`        |
+| `allSvgIcons[name].description` | `iconMetadata[name].description` from `snappy-icons`     |
+| `allSvgIcons[name].svg`         | `<Snappy name={name} />`, or the raw SVG file            |
+| `IconConfig`                    | `IconMetadata` from `snappy-icons`, without `svg`        |
+
+Breaking changes:
+
+- The package has no default export.
+- Icons render `Svg` without a wrapping `View`.
+- The unused `filled` and `containerStyle` props are gone.
+- The package ships ES modules and needs a bundler that supports package `exports`.
+
+`react-native-snappy` stays on npm for existing apps.
 
 ## Development
 
@@ -73,19 +123,17 @@ bun run expo
 
 ### Add an icon
 
-1. Add a kebab-case file such as `packages/react-native-snappy/icons/new-icon.svg`.
+1. Add a kebab-case file such as `packages/snappy-icons/icons/new-icon.svg`.
    Use `viewBox="0 0 24 24"` and `fill="none"` on the root. Use self-closing
    `path`, `circle`, `ellipse` or `rect` elements directly inside it. Use black
    strokes with round caps and joins, or black fills for solid details.
    Flatten groups and remove styles, masks and gradients.
-2. Add `"new-icon": {}` to `packages/react-native-snappy/metadata.json`.
+2. Add `"new-icon": {}` to `packages/snappy-icons/metadata.json`.
    Key order sets the public icon order. Add optional `keywords` (an array
    of strings) and `description` (a string) inside the object.
-3. Run these commands from the repo root, then reload Expo. Include the
-   generated registry with the SVG and metadata changes.
+3. Run these commands from the repo root, then reload Expo.
 
 ```sh
-bun run --cwd packages/react-native-snappy generate
 bun run build
 bun run test
 ```

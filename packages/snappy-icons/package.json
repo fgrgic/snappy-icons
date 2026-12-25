@@ -1,0 +1,70 @@
+{
+  "name": "snappy-icons",
+  "version": "0.1.0",
+  "description": "Snappy Icons for React and React Native",
+  "homepage": "https://github.com/fgrgic/snappy-icons#readme",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./react": {
+      "types": "./lib/react/index.d.ts",
+      "default": "./lib/react/index.js"
+    },
+    "./react/icons/*": {
+      "types": "./lib/generated/react/*.d.ts",
+      "default": "./lib/generated/react/*.js"
+    },
+    "./react-native": {
+      "types": "./lib/react-native/index.d.ts",
+      "default": "./lib/react-native/index.js"
+    },
+    "./react-native/icons/*": {
+      "types": "./lib/generated/react-native/*.d.ts",
+      "default": "./lib/generated/react-native/*.js"
+    },
+    "./svg/*.svg": "./icons/*.svg",
+    "./package.json": "./package.json"
+  },
+  "author": "Fran Grgic <fran@grgi.ch>",
+  "license": "MIT",
+  "keywords": [
+    "icon pack",
+    "icons",
+    "react icons",
+    "react native icons",
+    "svg icons"
+  ],
+  "files": [
+    "icons",
+    "lib"
+  ],
+  "scripts": {
+    "generate": "bun scripts/generate.js",
+    "compile": "bun run generate && rm -rf lib && tsc -p .",
+    "lint": "oxlint src scripts",
+    "prepare": "bun run compile",
+    "test": "bun run generate && bun test src",
+    "typecheck": "bun run generate && tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "oxlint": "^1.0.0",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-svg": "15.16.0",
+    "typescript": "^5.3.3"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native-svg": "*"
+  },
+  "peerDependenciesMeta": {
+    "react-native-svg": {
+      "optional": true
+    }
+  }
+}

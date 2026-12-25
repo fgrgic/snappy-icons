@@ -1,0 +1,112 @@
+![Snappy Icons](https://github.com/fgrgic/snappy-icons/blob/main/assets/cover/cover.png?raw=true)
+
+# Snappy Icons
+
+Snappy Icons is a collection of more than 350 open source icons for React and React Native.
+The icons are designed on a 24x24 grid.
+Browse them on [snappyicons.com](https://snappyicons.com).
+
+## Installation
+
+React:
+
+```sh
+npm install snappy-icons
+```
+
+Expo:
+
+```sh
+npx expo install snappy-icons react-native-svg
+```
+
+In a bare React Native app, install both packages with npm and run `pod install`.
+
+## Usage
+
+```tsx
+import { ChevronRight } from 'snappy-icons/react';
+
+const Next = () => <ChevronRight size={24} strokeWidth={2} />;
+```
+
+Use `snappy-icons/react-native` for the same exports in React Native.
+
+Component names are the icon names in PascalCase, so `bar-chart-2` is `BarChart2`. Rename icons that clash with other
+imports: `import { Image as ImageIcon } from 'snappy-icons/react'`.
+
+### Props
+
+| Prop              | Description                                            | Default                                  |
+| ----------------- | ------------------------------------------------------ | ---------------------------------------- |
+| **`size`**        | Width and height of the icon.                          | `24`                                     |
+| **`color`**       | Color of outlines and filled details.                  | `currentColor` on web, `#000` on native  |
+| **`strokeWidth`** | Outline width. It stays the same at every icon `size`. | `2`                                      |
+
+Other props go to the root `svg` on web and `Svg` on native. On web, refs need React 19.
+
+### Direct imports
+
+Web production builds drop unused icons. Metro keeps every icon from the main
+entry by default, so import single files in React Native to keep the bundle small:
+
+```tsx
+import { ChevronRight } from 'snappy-icons/react-native/icons/chevron-right';
+```
+
+Use `snappy-icons/react/icons/chevron-right` on web.
+
+### Dynamic names
+
+`Snappy` picks an icon by its kebab-case name:
+
+```tsx
+import { Snappy } from 'snappy-icons/react';
+import type { IconName } from 'snappy-icons';
+
+const Icon = ({ name }: { name: IconName }) => (
+  <Snappy name={name} color='tomato' />
+);
+```
+
+Unknown names render `question-circle`. `Snappy` adds every icon to your bundle:
+about 130 KB minified, or 32 KB gzipped, on web. Import icons by component when
+you know them up front.
+
+### Names and keywords
+
+The root entry has no React code. Use it to build search or pickers:
+
+```ts
+import { iconMetadata, iconNames } from 'snappy-icons';
+
+iconNames; // ['snap', 'arrow-big-down', ...]
+iconMetadata.snap; // { keywords: ['snappy', ...], description: 'Fingers snapping' }
+```
+
+### SVG files
+
+Raw files are at `snappy-icons/svg/<name>.svg`, such as `snappy-icons/svg/chevron-right.svg`.
+
+## Migrate from react-native-snappy
+
+Install `snappy-icons`, then update the imports:
+
+| react-native-snappy             | snappy-icons                                             |
+| ------------------------------- | -------------------------------------------------------- |
+| `import Snappy from`            | `import { Snappy } from 'snappy-icons/react-native'`     |
+| `snappyNameArray`               | `iconNames` from `snappy-icons`                          |
+| `SnappyIconNames`               | `IconName` from `snappy-icons`                           |
+| `allSvgIcons[name].keywords`    | `iconMetadata[name].keywords` from `snappy-icons`        |
+| `allSvgIcons[name].description` | `iconMetadata[name].description` from `snappy-icons`     |
+| `allSvgIcons[name].svg`         | `<Snappy name={name} />`, or the raw SVG file            |
+| `IconConfig`                    | `IconMetadata` from `snappy-icons`, without `svg`        |
+
+Breaking changes:
+
+- The package has no default export.
+- Icons render `Svg` without a wrapping `View`.
+- The unused `filled` and `containerStyle` props are gone.
+- The package ships ES modules and needs a bundler that supports package `exports`.
+
+`react-native-snappy` stays on npm for existing apps.

@@ -1,5 +1,5 @@
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
-import Snappy from 'react-native-snappy';
+import { Snappy } from 'snappy-icons/react-native';
 
 export default function App() {
   return (

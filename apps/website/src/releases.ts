@@ -7,6 +7,30 @@ export interface Release {
 
 export const releases: Release[] = [
   {
+    version: 'v0.1.2',
+    sections: [
+      {
+        title: 'New',
+        text: 'Added card suits, more playing cards, layout grids, sliders, color tools, ' +
+          'balls in motion, a droplet, a lens and a tag.',
+        icons: [
+          'club', 'diamond', 'spade', 'playing-card', 'playing-cards', 'playing-cards-2',
+          'layout-grid', 'layout-grid-circles', 'sliders', 'sliders-2', 'palette', 'swatches-fan',
+          'ball-bounce-lines', 'ball-speed-lines', 'droplet', 'lens', 'tag',
+        ],
+      },
+      {
+        title: 'Updated',
+        text: 'Added card game keywords to the heart.',
+        icons: ['heart'],
+      },
+      {
+        title: 'Removed',
+        text: 'Removed cards. Use playing-cards, which has the same artwork.',
+      },
+    ],
+  },
+  {
     version: 'v0.1.1',
     sections: [
       {
@@ -23,7 +47,7 @@ export const releases: Release[] = [
         text: 'Added four spline charts, a dashed square with a plus sign, playing cards, a crown and a sunset.',
         icons: [
           'spline-chart-up', 'spline-chart-up-2', 'spline-chart-down', 'spline-chart-down-2',
-          'square-dashed-plus', 'cards', 'crown', 'sunset',
+          'square-dashed-plus', 'playing-cards', 'crown', 'sunset',
         ],
       },
       {

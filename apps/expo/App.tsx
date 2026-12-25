@@ -1,6 +1,5 @@
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
-import { ChevronRight, HeartFilled, Snappy } from 'snappy-icons/react-native';
-import { Egg } from 'snappy-icons/react-native/icons/egg';
+import { Snappy } from 'snappy-icons/react-native';
 
 export default function App() {
   return (
@@ -8,14 +7,6 @@ export default function App() {
       style={styles.container}
       contentContainerStyle={styles.contentContainer}
     >
-      <Text style={styles.heading}>snappy-icons</Text>
-      <Text style={styles.heading2}>Named, direct and dynamic</Text>
-      <View style={styles.iconGroup}>
-        <ChevronRight size={40} strokeWidth={1} />
-        <HeartFilled color='tomato' />
-        <Egg />
-        <Snappy name='chevron-right' color='tomato' />
-      </View>
       <Text style={styles.heading}>v0.0.21</Text>
       <Text style={styles.heading2}>New</Text>
       <Text style={styles.body}>

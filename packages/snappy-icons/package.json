@@ -1,6 +1,6 @@
 {
   "name": "snappy-icons",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Snappy Icons for React and React Native",
   "homepage": "https://github.com/fgrgic/snappy-icons#readme",
   "type": "module",
@@ -14,6 +14,10 @@
       "types": "./lib/react/index.d.ts",
       "default": "./lib/react/index.js"
     },
+    "./react/*": {
+      "types": "./lib/generated/react/*.d.ts",
+      "default": "./lib/generated/react/*.js"
+    },
     "./react/icons/*": {
       "types": "./lib/generated/react/*.d.ts",
       "default": "./lib/generated/react/*.js"
@@ -21,6 +25,10 @@
     "./react-native": {
       "types": "./lib/react-native/index.d.ts",
       "default": "./lib/react-native/index.js"
+    },
+    "./react-native/*": {
+      "types": "./lib/generated/react-native/*.d.ts",
+      "default": "./lib/generated/react-native/*.js"
     },
     "./react-native/icons/*": {
       "types": "./lib/generated/react-native/*.d.ts",

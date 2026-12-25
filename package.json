@@ -3,12 +3,13 @@
   "private": true,
   "workspaces": [
     "apps/expo",
+    "apps/website",
     "packages/snappy-icons"
   ],
   "scripts": {
     "build": "bun run --cwd packages/snappy-icons compile",
     "expo": "bun run --cwd apps/expo start",
-    "typecheck": "bun run --cwd packages/snappy-icons typecheck && bun run --cwd apps/expo typecheck",
+    "typecheck": "bun run --cwd packages/snappy-icons typecheck && bun run --cwd apps/expo typecheck && bun run --cwd apps/website typecheck",
     "lint": "bun run --cwd packages/snappy-icons lint",
     "test": "bun run --cwd packages/snappy-icons test"
   }

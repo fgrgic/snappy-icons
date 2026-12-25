@@ -1,76 +1,111 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState, type MouseEvent } from 'react';
+import { ChevronLeft, Menu, Moon, Snap, Sun, X } from 'snappy-icons/react';
 import { About } from './About';
 import { Changelog } from './Changelog';
 import { Home } from './Home';
+import { Install } from './Install';
 
-const themes = ['light', 'dark', 'oled'] as const;
-type Theme = (typeof themes)[number];
+const pages = [
+  { path: '/', label: 'Home' },
+  { path: '/about', label: 'About', Page: About },
+  { path: '/install', label: 'Install', Page: Install },
+  { path: '/changelog', label: 'Changelog', Page: Changelog },
+];
 
-const usePath = () => {
-  const [path, setPath] = useState(location.pathname);
-  useEffect(() => {
-    const onPop = () => setPath(location.pathname);
-    addEventListener('popstate', onPop);
-    return () => removeEventListener('popstate', onPop);
-  }, []);
-  const go = (to: string) => {
-    history.pushState(null, '', to);
-    setPath(to);
-    scrollTo(0, 0);
-  };
-  return [path, go] as const;
-};
+function currentPath() {
+  const path = location.pathname.replace(/\/+$/, '');
+  return !path || path === '/home' ? '/' : path;
+}
 
 export const App = () => {
-  const [path, go] = usePath();
-  const [theme, setTheme] = useState<Theme>(
-    () => (localStorage.getItem('theme') as Theme) || 'light',
-  );
-  useEffect(() => {
-    document.documentElement.dataset.theme = theme;
-    localStorage.setItem('theme', theme);
-  }, [theme]);
+  const [path, setPath] = useState(currentPath);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const menuButton = useRef<HTMLButtonElement>(null);
 
-  const link = (to: string, label: string) => (
-    <a
-      href={to}
-      aria-current={path === to ? 'page' : undefined}
-      onClick={(e) => {
-        e.preventDefault();
-        go(to);
-      }}
-    >
-      {label}
-    </a>
-  );
+  useEffect(() => {
+    const onPopState = () => {
+      setMenuOpen(false);
+      setPath(currentPath());
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, []);
+
+  const navigate = (event: MouseEvent<HTMLAnchorElement>) => {
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    setMenuOpen(false);
+    const next = event.currentTarget.pathname;
+    if (next !== path) {
+      history.pushState(null, '', next);
+      setPath(next);
+    }
+    window.scrollTo(0, 0);
+  };
+
+  const Page = pages.find((page) => page.path === path)?.Page;
+  const root = document.documentElement;
+  const [dark, setDark] = useState(root.dataset.theme === 'dark');
+  const defaultColor = getComputedStyle(root).getPropertyValue('--surface-foreground').trim();
+
+  const toggleTheme = () => {
+    const theme = dark ? 'light' : 'dark';
+    root.dataset.theme = theme;
+    setDark(!dark);
+    localStorage.setItem('theme', theme);
+  };
 
   return (
     <>
-      <header className='header'>
-        <nav>
-          {link('/', 'Icons')}
-          {link('/changelog', 'Changelog')}
-          {link('/about', 'About')}
-        </nav>
-        <select
-          aria-label='Theme'
-          value={theme}
-          onChange={(e) => setTheme(e.target.value as Theme)}
+      <header>
+        <a className='brand' href='/' onClick={navigate}><Snap size={48} strokeWidth={4} />snappy icons</a>
+        <div
+          className='top'
+          onKeyDown={(event) => {
+            if (menuOpen && event.key === 'Escape') {
+              event.stopPropagation();
+              setMenuOpen(false);
+              menuButton.current?.focus();
+            }
+          }}
         >
-          {themes.map((t) => (
-            <option key={t} value={t}>
-              {t}
-            </option>
-          ))}
-        </select>
+          <button
+            ref={menuButton}
+            className='plain menu-toggle'
+            aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+            aria-expanded={menuOpen}
+            aria-controls='navigation'
+            onClick={() => setMenuOpen(!menuOpen)}
+          >
+            {menuOpen ? <X /> : <Menu />}
+          </button>
+          <div id='navigation'>
+            <nav aria-label='Pages'>
+              {pages.map((page) => (
+                <a key={page.path} href={page.path} onClick={navigate} aria-current={page.path === path ? 'page' : undefined}>
+                  {page.label}
+                </a>
+              ))}
+            </nav>
+            <nav aria-label='Project'>
+              <a href='https://github.com/fgrgic/snappy-icons'>GitHub</a>
+              <a href='https://www.npmjs.com/package/snappy-icons'>npm</a>
+            </nav>
+          </div>
+          <button
+            className='plain'
+            aria-label={dark ? 'Switch to light mode' : 'Switch to dark mode'}
+            onClick={toggleTheme}
+          >
+            {dark ? <Sun /> : <Moon />}
+          </button>
+        </div>
       </header>
       <main>
-        {path === '/about' ? (
-          <About />
-        ) : path === '/changelog' ? (
-          <Changelog />
+        {Page ? (
+          <Page />
         ) : (
-          <Home />
+          <Home defaultColor={defaultColor} />
         )}
       </main>
     </>

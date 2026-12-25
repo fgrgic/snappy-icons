@@ -86,16 +86,21 @@ export function componentName(name) {
 
 function validateMetadata(meta) {
   if (!meta || typeof meta !== 'object' || Array.isArray(meta) ||
-      Object.keys(meta).some(key => !['keywords', 'description'].includes(key))) {
+      Object.keys(meta).some(key => !['keywords', 'description', 'category'].includes(key))) {
     throw Error('Invalid metadata');
   }
-  const { keywords = [], description = '' } = meta;
-  if (!Array.isArray(keywords) || [...keywords, description].some(value => typeof value !== 'string')) {
+  const { keywords = [], description = '', category = '' } = meta;
+  if (!Array.isArray(keywords) || [...keywords, description, category].some(value => typeof value !== 'string')) {
     throw Error('Invalid metadata');
   }
 }
 
-export function generate(dir) {
+export function iconName(file) {
+  if (!/^[a-z][a-z0-9]*(?:-[a-z0-9]+)*\.svg$/.test(file)) throw Error(`Invalid filename: ${file}`);
+  return file.slice(0, -4);
+}
+
+export function readCatalogue(dir) {
   const source = readFileSync(join(dir, 'metadata.json'), 'utf8');
   const metadata = JSON.parse(source);
   if (!metadata || Array.isArray(metadata) || typeof metadata !== 'object') {
@@ -108,15 +113,20 @@ export function generate(dir) {
     if (names.has(name.text)) throw Error(`metadata.json: duplicate icon ${name.text}`);
     names.add(name.text);
   }
-  const files = readdirSync(join(dir, 'icons'));
-  for (const file of files) {
-    if (!/^[a-z][a-z0-9]*(?:-[a-z0-9]+)*\.svg$/.test(file)) throw Error(`Invalid filename: ${file}`);
-    if (!Object.hasOwn(metadata, file.slice(0, -4))) throw Error(`${file}: missing metadata entry`);
+  const files = new Map();
+  for (const file of readdirSync(join(dir, 'icons'))) {
+    const name = iconName(file);
+    if (!Object.hasOwn(metadata, name)) throw Error(`${file}: missing metadata entry`);
+    files.set(name, readFileSync(join(dir, 'icons', file), 'utf8'));
   }
+  return { metadata, files };
+}
+
+export function validateCatalogue({ metadata, files }) {
   const components = new Map(reservedNames.map(name => [name, 'a package export']));
-  const icons = Object.entries(metadata).map(([name, meta]) => {
+  return Object.entries(metadata).map(([name, meta]) => {
     const file = name + '.svg';
-    if (!files.includes(file)) throw Error(`metadata.json: missing ${file}`);
+    if (!files.has(name)) throw Error(`metadata.json: missing ${file}`);
     const component = componentName(name);
     try {
       if (components.has(component)) {
@@ -124,13 +134,18 @@ export function generate(dir) {
       }
       components.set(component, file);
       validateMetadata(meta);
-      const shapes = parseSvg(readFileSync(join(dir, 'icons', file), 'utf8'));
+      const shapes = parseSvg(files.get(name));
       return { name, component, shapes };
     } catch (error) {
       throw Error(`${file}: ${error.message}`);
     }
   });
+}
 
+export function generate(dir) {
+  const catalogue = readCatalogue(dir);
+  const { metadata } = catalogue;
+  const icons = validateCatalogue(catalogue);
   const output = new Map();
   const emit = (path, lines) => output.set(path, lines.join('\n') + '\n');
   emit('names.ts', [

@@ -26,5 +26,9 @@ export const downloadSvg = (name: IconName, style: IconStyle) => {
 const pascal = (name: string) =>
   name.replace(/(^|-)(\w)/g, (_, __, c: string) => c.toUpperCase());
 
-export const reactSnippet = (name: IconName, platform: 'react' | 'react-native') =>
-  `import { ${pascal(name)} } from 'snappy-icons/${platform}';\n\n<${pascal(name)} size={24} strokeWidth={2} />`;
+export const reactSnippet = (
+  name: IconName,
+  platform: 'react' | 'react-native',
+  { size, strokeWidth, color }: IconStyle,
+) =>
+  `import { ${pascal(name)} } from 'snappy-icons/${platform}';\n\n<${pascal(name)} size={${size}} strokeWidth={${strokeWidth}} color="${color}" />`;

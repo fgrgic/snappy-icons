@@ -1,24 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
-  <circle cx="12" cy="12" r="9" stroke="black" stroke-width="2" />
-  <path
-    d="M16 13C15.6782 14.7026 14.0098 16 12 16C9.99021 16 8.32184 14.7026 8 13"
-    stroke="black"
-    stroke-width="2"
-    stroke-linecap="round"
-  />
-  <path d="M8 13L16 13" stroke="black" stroke-width="2" />
-  <path
-    d="M9 10H9.01"
-    stroke="black"
-    stroke-width="2"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
-  <path
-    d="M15.5 10H14"
-    stroke="black"
-    stroke-width="2"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="12" cy="12" r="9" stroke-width="2" stroke="black"/>
+<path d="M16 13C15.6782 14.7026 14.0098 16 12 16C9.99021 16 8.32184 14.7026 8 13" stroke-width="2" stroke-linecap="round" stroke="black"/>
+<path d="M8 13L16 13" stroke-width="2" stroke="black"/>
+<path d="M9 10H9.01" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path d="M15.5 10H14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
 </svg>

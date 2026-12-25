@@ -1,10 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
-  <path
-    d="M9.3 5C8.90828 5 8.51655 5.33152 8.19904 5.77813C7.559 6.67837 6.60457 7.625 5.5 7.625H5C3.89543 7.625 3 8.52043 3 9.625V17C3 18.1046 3.89543 19 5 19H19C20.1046 19 21 18.1046 21 17V9.625C21 8.52043 20.1046 7.625 19 7.625H18.5C17.3954 7.625 16.3949 6.69325 15.7432 5.80145C15.4082 5.34311 15.0188 5 14.7 5M9.3 5C10.2 5 13.8 5 14.7 5M9.3 5H14.7"
-    stroke="black"
-    stroke-width="2"
-    stroke-linecap="round"
-  />
-  <circle cx="12" cy="13" r="3" stroke="black" stroke-width="2" />
-  <circle cx="17" cy="10" r="1" fill="black" />
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M21 9.625V17C21 18.1046 20.1046 19 19 19H5C3.89543 19 3 18.1046 3 17V9.625C3 8.52043 3.89543 7.625 5 7.625H5.5C6.60457 7.625 7.559 6.67837 8.19904 5.77813C8.51655 5.33152 8.90828 5 9.3 5H14.7C15.0188 5 15.4082 5.34311 15.7432 5.80145C16.3949 6.69325 17.3954 7.625 18.5 7.625H19C20.1046 7.625 21 8.52043 21 9.625Z" stroke-width="2" stroke-linecap="round" stroke="black"/>
+<circle cx="12" cy="13" r="3" stroke-width="2" stroke="black"/>
+<circle cx="17" cy="10" r="1" fill="black"/>
 </svg>

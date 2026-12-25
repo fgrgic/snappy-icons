@@ -1,84 +1,128 @@
-import { useDeferredValue, useEffect, useState } from 'react';
-import { Snappy, type IconName } from 'snappy-icons/react';
-import { countLabel, isHexColor, searchIcons } from './catalogue';
+import { type CSSProperties, useDeferredValue, useEffect, useRef, useState } from 'react';
+import { useCopy } from './useCopy';
+import { iconMetadata } from 'snappy-icons';
+import { Snappy, X, type IconName } from 'snappy-icons/react';
+import { isHexColor, searchIcons } from './catalogue';
 import { downloadSvg, reactSnippet, toSvg, type IconStyle } from './svg';
 
-const useCopy = () => {
-  const [message, setMessage] = useState('');
-  useEffect(() => {
-    if (!message) return;
-    const timeout = setTimeout(() => setMessage(''), 2000);
-    return () => clearTimeout(timeout);
-  }, [message]);
-  const copy = async (text: string, label: string) => {
-    await navigator.clipboard.writeText(text);
-    setMessage(`Copied ${label} to clipboard`);
-  };
-  return [message, copy] as const;
+interface SliderProps {
+  label: string;
+  min: number;
+  max: number;
+  step?: number;
+  value: number;
+  onChange: (value: number) => void;
+}
+
+const Slider = ({ label, min, max, step, value, onChange }: SliderProps) => {
+  const progress = (value - min) / (max - min);
+  return (
+    <label>
+      {label} {value}
+      <input
+        type='range'
+        min={min}
+        max={max}
+        step={step}
+        value={value}
+        style={{ '--progress': `${progress * 100}%` } as CSSProperties}
+        onChange={(event) => onChange(event.target.valueAsNumber)}
+      />
+    </label>
+  );
 };
 
-export const Home = () => {
+export const Home = ({ defaultColor }: { defaultColor: string }) => {
   const [query, setQuery] = useState('');
   const [size, setSize] = useState(24);
   const [strokeWidth, setStrokeWidth] = useState(2);
-  const [hex, setHex] = useState('');
+  const [digits, setDigits] = useState('');
   const [selected, setSelected] = useState<IconName | null>(null);
-  const [message, copy] = useCopy();
 
   const deferredQuery = useDeferredValue(query);
   const names = searchIcons(deferredQuery);
-  const color = isHexColor(hex) ? hex : 'currentColor';
+  const hex = '#' + digits;
+  const color = isHexColor(hex) ? hex : defaultColor;
   const style: IconStyle = { size, strokeWidth, color };
+
+  const trigger = useRef<HTMLButtonElement>(null);
+  const actions = useRef<HTMLButtonElement>(null);
+  const search = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    if (!selected) return;
+    actions.current?.focus({ preventScroll: true });
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') close();
+    };
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, [selected]);
+
+  function close() {
+    setSelected(null);
+    const target = trigger.current?.isConnected ? trigger.current : search.current;
+    target?.focus();
+  }
 
   return (
     <>
-      <section className='prose'>
-        <h1>snappy icons</h1>
-        <p>{countLabel} open source icons for React and React Native.</p>
-        <pre>npm install snappy-icons</pre>
-        <pre>npx expo install snappy-icons react-native-svg</pre>
-      </section>
-
+      <h1>Customize</h1>
       <div className='controls'>
-        <label>
-          Search
-          <input
-            type='search'
-            value={query}
-            placeholder='Search icons'
-            onChange={(e) => setQuery(e.target.value)}
-          />
-        </label>
-        <label>
+        <div>
           Color
-          <input
-            value={hex}
-            placeholder='#ff6347'
-            aria-invalid={hex !== '' && !isHexColor(hex)}
-            onChange={(e) => setHex(e.target.value)}
-          />
-        </label>
-        <label>
-          Size {size}
-          <input
-            type='range'
-            min={12}
-            max={64}
-            value={size}
-            onChange={(e) => setSize(Number(e.target.value))}
-          />
-        </label>
-        <label>
-          Stroke {strokeWidth}
-          <input
-            type='range'
-            min={1}
-            max={4}
-            step={0.5}
-            value={strokeWidth}
-            onChange={(e) => setStrokeWidth(Number(e.target.value))}
-          />
-        </label>
+          <span className='color'>
+            <input
+              type='color'
+              aria-label='Pick color'
+              value={color.length === 4 ? '#' + color.slice(1).split('').map(c => c + c).join('') : color}
+              onChange={(e) => setDigits(e.target.value.slice(1))}
+            />
+            <label className='hex'>
+              <span aria-hidden='true'>#</span>
+              <input
+                aria-label='Hex color'
+                value={digits}
+                placeholder={defaultColor.slice(1)}
+                aria-invalid={digits !== '' && !isHexColor(hex)}
+                onChange={(e) => setDigits(e.target.value.trim().replace(/^#+/, ''))}
+              />
+            </label>
+          </span>
+        </div>
+        <Slider label='Size' min={12} max={64} value={size} onChange={setSize} />
+        <Slider
+          label='Stroke'
+          min={0.5}
+          max={4}
+          step={0.5}
+          value={strokeWidth}
+          onChange={setStrokeWidth}
+        />
+      </div>
+
+      <div className='search'>
+        <label htmlFor='icon-search'>Search</label>
+        <input
+          id='icon-search'
+          ref={search}
+          type='search'
+          value={query}
+          placeholder='E.g. device'
+          onChange={(e) => setQuery(e.target.value)}
+        />
+        {query && (
+          <button
+            className='plain'
+            aria-label='Clear search'
+            onClick={() => {
+              setQuery('');
+              search.current?.focus();
+            }}
+          >
+            <X size={20} />
+          </button>
+        )}
       </div>
 
       {names.length === 0 && (
@@ -90,41 +134,75 @@ export const Home = () => {
             <button
               type='button'
               aria-pressed={selected === name}
-              onClick={() => {
+              title={name}
+              aria-label={name}
+              onClick={(event) => {
+                trigger.current = event.currentTarget;
+                if (selected === name) actions.current?.focus({ preventScroll: true });
                 setSelected(name);
-                copy(name, `"${name}"`);
               }}
             >
               <Snappy name={name} {...style} />
-              <span>{name}</span>
             </button>
           </li>
         ))}
       </ul>
 
       {selected && (
-        <aside className='detail' aria-label={`${selected} actions`}>
-          <strong>{selected}</strong>
-          <button onClick={() => copy(toSvg(selected, style), 'SVG')}>
-            Copy SVG
-          </button>
-          <button onClick={() => downloadSvg(selected, style)}>Download SVG</button>
-          <button onClick={() => copy(reactSnippet(selected, 'react'), 'React snippet')}>
-            Copy React
-          </button>
-          <button
-            onClick={() => copy(reactSnippet(selected, 'react-native'), 'React Native snippet')}
-          >
-            Copy React Native
-          </button>
-          <button onClick={() => setSelected(null)} aria-label='Close'>
-            Close
-          </button>
-        </aside>
+        <IconDetail key={selected} selected={selected} style={style} actions={actions} close={close} />
       )}
-      <div className='toast' role='status' data-shown={message !== ''}>
-        {message}
-      </div>
+    </>
+  );
+};
+
+interface IconDetailProps {
+  selected: IconName;
+  style: IconStyle;
+  actions: React.RefObject<HTMLButtonElement | null>;
+  close: () => void;
+}
+
+const IconDetail = ({ selected, style, actions, close }: IconDetailProps) => {
+  const { size, color, strokeWidth } = style;
+  const { copy, copyButton, status } = useCopy();
+
+  return (
+    <>
+      <aside className='detail' aria-label={`${selected} actions`}>
+        <div className='preview' aria-hidden='true'>
+          <Snappy
+            name={selected}
+            size={120}
+            color={color}
+            strokeWidth={strokeWidth * 24 / size}
+          />
+        </div>
+        <div className='info'>
+          <div className='icon-name'>
+            <strong>{selected}</strong>
+            {copyButton(selected, 'icon name', actions)}
+          </div>
+          <div className='keywords'>{iconMetadata[selected].keywords?.join(' · ')}</div>
+          <div className='actions'>
+            <button onClick={() => copy(toSvg(selected, style), 'SVG')}>
+              Copy SVG
+            </button>
+            <button onClick={() => downloadSvg(selected, style)}>Download SVG</button>
+            <button onClick={() => copy(reactSnippet(selected, 'react', style), 'React snippet')}>
+              Copy React
+            </button>
+            <button
+              onClick={() => copy(reactSnippet(selected, 'react-native', style), 'React Native snippet')}
+            >
+              Copy React Native
+            </button>
+          </div>
+        </div>
+        <button className='plain close' onClick={close} aria-label='Close'>
+          <X />
+        </button>
+      </aside>
+      {status}
     </>
   );
 };

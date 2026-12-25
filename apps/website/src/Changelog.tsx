@@ -11,13 +11,15 @@ export const Changelog = () => (
           <div key={section.title}>
             <h3>{section.title}</h3>
             <p>{section.text}</p>
-            <div className='icon-row'>
-              {section.icons.map((name) => (
-                <span key={name} title={name}>
-                  <Snappy name={name} />
-                </span>
-              ))}
-            </div>
+            {section.icons && (
+              <div className='icon-row'>
+                {section.icons.map((name) => (
+                  <span key={name} title={name}>
+                    <Snappy name={name} />
+                  </span>
+                ))}
+              </div>
+            )}
           </div>
         ))}
       </article>

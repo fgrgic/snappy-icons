@@ -1,23 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
-  <circle cx="10" cy="8" r="4" stroke="black" stroke-width="2" />
-  <path
-    d="M16 4.53513C17.1956 5.22674 18 6.51943 18 8C18 9.48056 17.1956 10.7732 16 11.4649"
-    stroke="black"
-    stroke-width="2"
-    stroke-linecap="round"
-  />
-  <path
-    d="M3 21V19C3 16.7909 4.79086 15 7 15H13C15.2091 15 17 16.7909 17 19V21"
-    stroke="black"
-    stroke-width="2"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
-  <path
-    d="M21 21V19C21 17.5194 20.1956 16.2267 19 15.5351"
-    stroke="black"
-    stroke-width="2"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="10" cy="8" r="4" stroke-width="2" stroke="black"/>
+<path d="M16 4.53513C17.1956 5.22675 18 6.51944 18 8C18 9.48057 17.1956 10.7733 16 11.4649" stroke-width="2" stroke-linecap="round" stroke="black"/>
+<path d="M3 21V19C3 16.7909 4.79086 15 7 15H13C15.2091 15 17 16.7909 17 19V21" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path d="M21 21V19C21 17.5194 20.1956 16.2267 19 15.5351" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
 </svg>

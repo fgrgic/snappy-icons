@@ -7,10 +7,13 @@
     "packages/snappy-icons"
   ],
   "scripts": {
+    "import:icons": "bun packages/snappy-icons/scripts/import-icons.js",
     "build": "bun run --cwd packages/snappy-icons compile",
+    "dev:website": "bun run build && bun run --cwd apps/website dev",
+    "build:website": "bun run build && bun run --cwd apps/website build",
     "expo": "bun run --cwd apps/expo start",
     "typecheck": "bun run --cwd packages/snappy-icons typecheck && bun run --cwd apps/expo typecheck && bun run --cwd apps/website typecheck",
-    "lint": "bun run --cwd packages/snappy-icons lint",
-    "test": "bun run --cwd packages/snappy-icons test"
+    "lint": "bun run --cwd packages/snappy-icons lint && oxlint apps/website/src apps/website/tests apps/website/vite.config.ts",
+    "test": "bun run --cwd packages/snappy-icons test && bun run build && bun test ./apps/website/tests"
   }
 }

@@ -1,27 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
-  <path
-    d="M18 17H19C20.1046 17 21 16.1046 21 15V12.9098C21 11.8551 20.1449 11 19.0902 11H18.2361C17.2087 11 16.5406 9.91887 17 9V9C17.4594 8.08113 16.7913 7 15.7639 7L14.636 7C13.6025 7 12.8871 8.03229 13.25 9V9C13.6129 9.96771 12.8975 11 11.864 11H11.6373C10.7331 11 10 10.2669 10 9.36267V8C10 6.89543 9.10457 6 8 6H5C3.89543 6 3 6.89543 3 8V13V15C3 16.1046 3.89543 17 5 17H6"
-    stroke="black"
-    stroke-width="2"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
-  <circle cx="8" cy="17" r="2" stroke="black" stroke-width="2" />
-  <circle cx="16" cy="17" r="2" stroke="black" stroke-width="2" />
-  <path
-    d="M10 17H14"
-    stroke="black"
-    stroke-width="2"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
-  <path
-    d="M21 20H3"
-    stroke="black"
-    stroke-width="2"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
-  <circle cx="10.5" cy="2.5" r="1.5" fill="black" />
-  <circle r="1" transform="matrix(-1 0 0 1 15 4)" fill="black" />
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M18 17H19C20.1046 17 21 16.1046 21 15V12.9098C21 11.8551 20.1449 11 19.0902 11H18.2361C17.2087 11 16.5406 9.91887 17 9C17.4594 8.08113 16.7913 7 15.7639 7L14.636 7C13.6025 7 12.8871 8.03229 13.25 9C13.6129 9.96771 12.8975 11 11.864 11H11.6373C10.7331 11 10 10.2669 10 9.36267V8C10 6.89543 9.10457 6 8 6H5C3.89543 6 3 6.89543 3 8V13V15C3 16.1046 3.89543 17 5 17H6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<circle cx="8" cy="17" r="2" stroke-width="2" stroke="black"/>
+<circle cx="16" cy="17" r="2" stroke-width="2" stroke="black"/>
+<path d="M10 17H14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path d="M21 20H3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<circle cx="10.5" cy="2.5" r="1.5" fill="black"/>
+<circle cx="15" cy="4" r="1" fill="black"/>
 </svg>

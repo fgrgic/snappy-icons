@@ -1,17 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
-  <path
-    d="M4 15.7324C3.4022 15.3866 3 14.7403 3 14V8C3 6.89543 3.89543 6 5 6H12C13.1046 6 14 6.89543 14 8V14C14 14.7403 13.5978 15.3866 13 15.7324M8 16H9"
-    stroke="black"
-    stroke-width="2"
-  />
-  <path
-    d="M15 16V16C14.4477 16 14 15.5523 14 15V7C14 6.44772 14.4477 6 15 6H17.4648C17.7992 6 18.1114 6.1671 18.2969 6.4453L19.8066 8.70994C19.9274 8.89115 20.1308 9 20.3486 9V9C20.7084 9 21 9.29164 21 9.65139V15C21 15.5523 20.5523 16 20 16V16H19"
-    stroke="black"
-    stroke-width="2"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
-  <circle cx="11" cy="16" r="2" stroke="black" stroke-width="2" />
-  <circle cx="6" cy="16" r="2" stroke="black" stroke-width="2" />
-  <circle cx="17" cy="16" r="2" stroke="black" stroke-width="2" />
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 15.7324C3.4022 15.3866 3 14.7403 3 14V8C3 6.89543 3.89543 6 5 6H12C13.1046 6 14 6.89543 14 8V14C14 14.7403 13.5978 15.3866 13 15.7324M8 16H9" stroke-width="2" stroke="black"/>
+<path d="M15 16C14.4477 16 14 15.5523 14 15V7C14 6.44772 14.4477 6 15 6H17.4648C17.7992 6 18.1114 6.1671 18.2969 6.4453L19.8066 8.70994C19.9274 8.89115 20.1308 9 20.3486 9C20.7084 9 21 9.29164 21 9.65139V15C21 15.5523 20.5523 16 20 16H19" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<circle cx="11" cy="16" r="2" stroke-width="2" stroke="black"/>
+<circle cx="6" cy="16" r="2" stroke-width="2" stroke="black"/>
+<circle cx="17" cy="16" r="2" stroke-width="2" stroke="black"/>
 </svg>

@@ -17,8 +17,9 @@
     "lib"
   ],
   "scripts": {
+    "generate": "bun scripts/generate.js",
     "compile": "rm -rf lib && tsc -p .",
-    "lint": "oxlint src",
+    "lint": "oxlint src scripts",
     "prepare": "bun run compile",
     "test": "bun test src",
     "typecheck": "tsc --noEmit"

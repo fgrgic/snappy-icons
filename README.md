@@ -71,8 +71,26 @@ bun run build
 bun run expo
 ```
 
-Edit icons in `packages/react-native-snappy/src`. Run `bun run build` again
-and reload Expo.
+### Add an icon
+
+1. Add a kebab-case file such as `packages/react-native-snappy/icons/new-icon.svg`.
+   Use `viewBox="0 0 24 24"` and `fill="none"` on the root. Use self-closing
+   `path`, `circle`, `ellipse` or `rect` elements directly inside it. Use black
+   strokes with round caps and joins, or black fills for solid details.
+   Flatten groups and remove styles, masks and gradients.
+2. Add `"new-icon": {}` to `packages/react-native-snappy/metadata.json`.
+   Key order sets the public icon order. Add optional `keywords` (an array
+   of strings) and `description` (a string) inside the object.
+3. Run these commands from the repo root, then reload Expo. Include the
+   generated registry with the SVG and metadata changes.
+
+```sh
+bun run --cwd packages/react-native-snappy generate
+bun run build
+bun run test
+```
+
+### Checks
 
 - `bun run typecheck` checks the library and Expo app after a build.
 - `bun run lint` checks the library.

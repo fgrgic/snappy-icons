@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path
+    d="M6.5 15C4.567 15 3 13.433 3 11.5C3 11.4188 3.00277 11.3382 3.00821 11.2584C3.00276 11.1729 3 11.0868 3 11C3 8.79086 4.79086 7 7 7C7.41666 7 7.81843 7.0637 8.19612 7.1819C8.7596 5.33975 10.4733 4 12.5 4C14.4623 4 16.1312 5.25598 16.7467 7.00789C16.8305 7.00266 16.9149 7 17 7C19.2091 7 21 8.79086 21 11C21 11.0868 20.9972 11.1729 20.9918 11.2584C20.9972 11.3382 21 11.4188 21 11.5C21 13.433 19.433 15 17.5 15H6.5Z"
+    stroke="black"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M15 18L15.01 18.01"
+    stroke="black"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M19 18L19.01 18.01"
+    stroke="black"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M6.99999 18L7.00999 18.01"
+    stroke="black"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M11 18L11.01 18.01"
+    stroke="black"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M13 20L13.01 20.01"
+    stroke="black"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M17 20L17.01 20.01"
+    stroke="black"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M4.99999 20L5.00999 20.01"
+    stroke="black"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M8.99999 20L9.00999 20.01"
+    stroke="black"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+</svg>

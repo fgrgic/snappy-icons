@@ -43,6 +43,7 @@ export function parseSvg(source) {
 
   let body = root[2].trim();
   const shapes = [];
+  let previousStroke;
   while (body) {
     const match = /^<(\w+)([^<>]*)\/>/.exec(body);
     if (!match || !Object.hasOwn(geometry, match[1])) {
@@ -73,7 +74,15 @@ export function parseSvg(source) {
     const fields = [...props]
       .filter(([key]) => !inherited.includes(key))
       .map(([key, value]) => [key.replace(/-([a-z])/g, (_, c) => c.toUpperCase()), value]);
-    shapes.push([shape, Object.fromEntries(fields)]);
+    const shapeProps = Object.fromEntries(fields);
+    // Paint overlapping stroke caps together to avoid seams at their junctions.
+    const plainStroke = shape === 'path' && shapeProps.stroke && fields.length === 2;
+    if (plainStroke && previousStroke && shapeProps.d.startsWith('M')) {
+      previousStroke.d += ' ' + shapeProps.d;
+    } else {
+      shapes.push([shape, shapeProps]);
+      previousStroke = plainStroke ? shapeProps : undefined;
+    }
     body = body.slice(tag.length).trim();
   }
   if (!shapes.length) throw Error('Empty svg');

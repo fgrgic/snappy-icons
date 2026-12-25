@@ -2,7 +2,7 @@ import { expect, test } from 'bun:test';
 import { mkdtempSync, mkdirSync, writeFileSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
-import { generate } from '../../scripts/generate';
+import { generate, parseSvg } from '../../scripts/generate';
 
 test('generates every icon in metadata order', async () => {
   const dir = join(import.meta.dir, '../..');
@@ -56,4 +56,20 @@ test('rejects invalid SVGs and mismatched metadata by name', () => {
   } finally {
     rmSync(dir, { recursive: true });
   }
+});
+
+test('paints adjacent plain strokes together without changing relative or styled paths', () => {
+  const shapes = parseSvg(`<svg viewBox="0 0 24 24">
+    <path d="M12 10L12 21" stroke="black"/>
+    <path d="M12 21L14 19" stroke="black" stroke-linecap="round"/>
+    <path d="M12 21L10 19" stroke="black"/>
+    <path d="m1 1l2 2" stroke="black"/>
+    <path d="M2 2H4" stroke="black" opacity="0.5"/>
+    <path d="M3 3H5" stroke="black"/>
+    <path d="M4 4H6" fill="black"/>
+  </svg>`);
+  expect(shapes.map(([, props]) => props.d)).toEqual([
+    'M12 10L12 21 M12 21L14 19 M12 21L10 19',
+    'm1 1l2 2', 'M2 2H4', 'M3 3H5', 'M4 4H6',
+  ]);
 });

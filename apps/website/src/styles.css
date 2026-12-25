@@ -136,6 +136,7 @@ input[aria-invalid='true'] { outline: 2px solid var(--surface-foreground-negativ
   background-image: linear-gradient(var(--surface-weak) 1px, transparent 1px),
                     linear-gradient(90deg, var(--surface-weak) 1px, transparent 1px);
   background-size: 12px 12px;
+  background-position: 5.5px 5.5px;
 }
 .preview [stroke] { vector-effect: none; }
 .info { min-width: 0; overflow-wrap: anywhere; }

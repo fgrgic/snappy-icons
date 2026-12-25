@@ -19,15 +19,18 @@ export const releases: Release[] = [
       },
       {
         title: 'Updated',
-        text: 'Gave the big arrows and game controller more room for thicker strokes. Centered the second lightbulb, and made the soccer icon scale better',
+        text: 'Gave the big arrows and game controller more room for thicker strokes. ' +
+          'Centered the second lightbulb and adjusted the seams on the soccer ball. ' +
+          'Refined the typing dots, mouse outline and sweat drop.',
         icons: [
           'arrow-big-down', 'arrow-big-left', 'arrow-big-right', 'arrow-big-up',
-          'game-controller', 'lightbulb-2', 'soccer'
+          'game-controller', 'lightbulb-2', 'soccer', 'chat-active', 'mouse-2', 'sweat',
         ],
       },
       {
         title: 'Removed',
-        text: 'Removed brand logos from the icon set.',
+        text: 'Removed the Apple, Dribbble, Facebook, Figma, Framer, GitHub, Google, ' +
+          'Instagram, LinkedIn, Slack, Twitter and YouTube logos.',
       },
     ],
   },
@@ -36,7 +39,7 @@ export const releases: Release[] = [
     sections: [
       {
         title: 'New',
-        text: 'Also added a few devices and an egg.',
+        text: 'Added a few devices and an egg.',
         icons: ['airpods-pro-case', 'headphones-2', 'mouse-2', 'keyboard', 'egg'],
       },
       {

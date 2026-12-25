@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type MouseEvent } from 'react';
-import { ChevronLeft, Menu, Moon, Snap, Sun, X } from 'snappy-icons/react';
+import { Menu, Moon, Snap, Sun, X } from 'snappy-icons/react';
 import { About } from './About';
 import { Changelog } from './Changelog';
 import { Home } from './Home';

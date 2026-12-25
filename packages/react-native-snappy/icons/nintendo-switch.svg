@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path
+    d="M4 8C4 5.79086 5.79086 4 8 4H10C11.1046 4 12 4.89543 12 6V18C12 19.1046 11.1046 20 10 20H8C5.79086 20 4 18.2091 4 16V8Z"
+    stroke="black"
+    stroke-width="2"
+  />
+  <path
+    d="M20 8C20 5.79086 18.2091 4 16 4H14C12.8954 4 12 4.89543 12 6V18C12 19.1046 12.8954 20 14 20H16C18.2091 20 20 18.2091 20 16V8Z"
+    stroke="black"
+    stroke-width="2"
+  />
+  <circle cx="8" cy="9" r="1" stroke="black" stroke-width="2" />
+  <circle cx="16" cy="13" r="1" stroke="black" stroke-width="2" />
+</svg>

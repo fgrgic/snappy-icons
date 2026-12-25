@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <circle
+    cx="12"
+    cy="12"
+    r="7.77819"
+    transform="rotate(45 12 12)"
+    stroke="black"
+    stroke-width="2"
+  />
+  <path
+    d="M12 4.66666C12 4.66666 12.6111 7.72222 10.1667 10.1667C7.72222 12.6111 4.66665 12 4.66665 12"
+    stroke="black"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M19.3333 12C19.3333 12 16.2778 11.3889 13.8333 13.8334C11.3889 16.2778 12 19.3334 12 19.3334"
+    stroke="black"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

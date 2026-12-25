@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path
+    d="M16 12H8L12 5L16 12Z"
+    stroke="black"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M20 19H12L16 12L20 19Z"
+    stroke="black"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M12 19H4L8 12L12 19Z"
+    stroke="black"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+</svg>

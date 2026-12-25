@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path
+    d="M20 19.1052V4.89478C20 4.50362 19.5711 4.26395 19.238 4.46895L7.69197 11.5742C7.3747 11.7694 7.3747 12.2306 7.69197 12.4258L19.238 19.531C19.5711 19.7361 20 19.4964 20 19.1052Z"
+    stroke="black"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M4 5V19"
+    stroke="black"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+</svg>

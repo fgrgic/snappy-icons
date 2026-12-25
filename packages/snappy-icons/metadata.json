@@ -1949,7 +1949,15 @@
       "rate",
       "love",
       "favorite",
-      "favourite"
+      "favourite",
+      "hearts",
+      "suit",
+      "playing cards",
+      "card game",
+      "deck",
+      "poker",
+      "casino",
+      "gambling"
     ],
     "category": "general"
   },
@@ -3861,17 +3869,6 @@
     ],
     "category": "general"
   },
-  "cards": {
-    "keywords": [
-      "playing",
-      "deck",
-      "hand",
-      "playing cards",
-      "poker",
-      "game"
-    ],
-    "category": "object"
-  },
   "crown": {
     "keywords": [
       "royal",
@@ -3896,5 +3893,234 @@
       "horizon"
     ],
     "category": "weather"
+  },
+  "layout-grid-circles": {
+    "keywords": [
+      "layout",
+      "grid",
+      "circles",
+      "dots",
+      "apps",
+      "gallery",
+      "view",
+      "dashboard"
+    ],
+    "category": "general"
+  },
+  "layout-grid": {
+    "keywords": [
+      "layout",
+      "grid",
+      "squares",
+      "tiles",
+      "apps",
+      "gallery",
+      "view",
+      "dashboard"
+    ],
+    "category": "general"
+  },
+  "sliders-2": {
+    "keywords": [
+      "settings",
+      "controls",
+      "adjust",
+      "filter",
+      "preferences",
+      "options",
+      "equalizer",
+      "tune"
+    ],
+    "category": "general"
+  },
+  "sliders": {
+    "keywords": [
+      "settings",
+      "controls",
+      "adjust",
+      "filter",
+      "preferences",
+      "options",
+      "equalizer",
+      "tune"
+    ],
+    "category": "general"
+  },
+  "ball-bounce-lines": {
+    "keywords": [
+      "bounce",
+      "bouncing",
+      "motion",
+      "animation",
+      "trajectory",
+      "path",
+      "spring",
+      "physics"
+    ],
+    "category": "object"
+  },
+  "ball-speed-lines": {
+    "keywords": [
+      "speed",
+      "fast",
+      "motion",
+      "animation",
+      "movement",
+      "velocity",
+      "quick",
+      "physics"
+    ],
+    "category": "object"
+  },
+  "club": {
+    "keywords": [
+      "clubs",
+      "clover",
+      "suit",
+      "playing cards",
+      "card game",
+      "deck",
+      "poker",
+      "casino",
+      "gambling"
+    ],
+    "category": "object"
+  },
+  "diamond": {
+    "keywords": [
+      "diamonds",
+      "rhombus",
+      "shape",
+      "suit",
+      "playing cards",
+      "card game",
+      "deck",
+      "poker",
+      "casino",
+      "gambling"
+    ],
+    "category": "object"
+  },
+  "droplet": {
+    "keywords": [
+      "water",
+      "drop",
+      "liquid",
+      "fluid",
+      "rain",
+      "humidity",
+      "ink",
+      "blood"
+    ],
+    "category": "object"
+  },
+  "lens": {
+    "keywords": [
+      "camera",
+      "photo",
+      "photography",
+      "glass",
+      "optics",
+      "focus",
+      "reflection"
+    ],
+    "category": "object"
+  },
+  "palette": {
+    "keywords": [
+      "color",
+      "colour",
+      "paint",
+      "art",
+      "artist",
+      "design",
+      "theme"
+    ],
+    "category": "object"
+  },
+  "playing-card": {
+    "keywords": [
+      "ace",
+      "diamond",
+      "game",
+      "playing cards",
+      "deck",
+      "hand",
+      "poker",
+      "blackjack",
+      "casino",
+      "gambling",
+      "card game"
+    ],
+    "category": "object"
+  },
+  "playing-cards-2": {
+    "keywords": [
+      "playing",
+      "game",
+      "playing cards",
+      "deck",
+      "hand",
+      "poker",
+      "blackjack",
+      "casino",
+      "gambling",
+      "card game"
+    ],
+    "category": "object"
+  },
+  "playing-cards": {
+    "keywords": [
+      "playing",
+      "game",
+      "playing cards",
+      "deck",
+      "hand",
+      "poker",
+      "blackjack",
+      "casino",
+      "gambling",
+      "card game"
+    ],
+    "category": "object"
+  },
+  "spade": {
+    "keywords": [
+      "spades",
+      "ace",
+      "suit",
+      "playing cards",
+      "card game",
+      "deck",
+      "poker",
+      "casino",
+      "gambling"
+    ],
+    "category": "object"
+  },
+  "swatches-fan": {
+    "keywords": [
+      "color",
+      "colour",
+      "swatch",
+      "palette",
+      "samples",
+      "pantone",
+      "paint",
+      "design",
+      "theme"
+    ],
+    "category": "object"
+  },
+  "tag": {
+    "keywords": [
+      "label",
+      "price",
+      "category",
+      "sale",
+      "discount",
+      "badge"
+    ],
+    "category": "object"
   }
 }

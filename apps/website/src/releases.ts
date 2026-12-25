@@ -7,6 +7,15 @@ export interface Release {
 
 export const releases: Release[] = [
   {
+    version: 'v0.1.1',
+    sections: [
+      {
+        title: 'New',
+        text: 'Added shorter paths for importing single icons, such as snappy-icons/react-native/chevron-right.',
+      },
+    ],
+  },
+  {
     version: 'v0.1.0',
     sections: [
       {

@@ -51,10 +51,10 @@ Web production builds drop unused icons. Metro keeps every icon from the main
 entry by default, so import single files in React Native to keep the bundle small:
 
 ```tsx
-import { ChevronRight } from 'snappy-icons/react-native/icons/chevron-right';
+import { ChevronRight } from 'snappy-icons/react-native/chevron-right';
 ```
 
-Use `snappy-icons/react/icons/chevron-right` on web.
+Use `snappy-icons/react/chevron-right` on web.
 
 ### Dynamic names
 

@@ -45,6 +45,18 @@ test('both snippets use the selected settings and an exported component', () => 
   }
 });
 
+test('direct imports resolve to the same component on every path', async () => {
+  for (const name of iconNames) {
+    for (const platform of ['react', 'react-native'] as const) {
+      const component = reactSnippet(name, platform, style).split(' ')[2];
+      const main = (platform === 'react' ? web : native) as Record<string, unknown>;
+      for (const path of [`${platform}/${name}`, `${platform}/icons/${name}`]) {
+        expect((await import(`snappy-icons/${path}`))[component]).toBe(main[component]);
+      }
+    }
+  }
+});
+
 test('standalone SVGs include dimensions and explicit colors', () => {
   for (const name of iconNames) {
     const svg = toSvg(name, style);

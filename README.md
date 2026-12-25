@@ -1,4 +1,4 @@
-![Snappy Icons](https://github.com/fgrgic/react-native-snappy/blob/main/assets/cover/cover.png?raw=true)
+![Snappy Icons](https://github.com/fgrgic/snappy-icons/blob/main/assets/cover/cover.png?raw=true)
 
 # Snappy Icons
 
@@ -60,3 +60,20 @@ Icons can be further configured with inline props:
 | **`size`**        | Rectangular size of the icon.                                        | `24`     |
 | **`color`**       | The stroke prop refers to the color outline the icon.                | `"#000"` |
 | **`strokeWidth`** | The strokeWidth prop specifies the width of the outline on the icon. | `2`      |
+
+## Development
+
+Run these commands from the repo root with Bun 1.4.4.
+
+```sh
+bun install --frozen-lockfile
+bun run build
+bun run expo
+```
+
+Edit icons in `packages/react-native-snappy/src`. Run `bun run build` again
+and reload Expo.
+
+- `bun run typecheck` checks the library and Expo app after a build.
+- `bun run lint` checks the library.
+- `bun run test` runs the library's Bun tests.

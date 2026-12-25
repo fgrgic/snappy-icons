@@ -104,6 +104,9 @@ Install `snappy-icons`, then update the imports:
 
 Breaking changes:
 
+- The package omits brand logos. Replace imports of `apple`, `dribbble`,
+  `facebook`, `figma`, `framer`, `github`, `google`, `instagram`, `linkedin`,
+  `slack`, `twitter` and `youtube` with your own assets.
 - The package has no default export.
 - Icons render `Svg` without a wrapping `View`.
 - The unused `filled` and `containerStyle` props are gone.
@@ -120,6 +123,34 @@ bun install --frozen-lockfile
 bun run build
 bun run expo
 ```
+
+### Website
+
+Run `bun run dev:website` to start Vite or `bun run build:website` to build
+`apps/website/dist`. Both commands build the local icon package first.
+Restart the dev server after changing the package.
+
+### Import a Figma export
+
+Point the command at the folder containing the category folders. Preview the
+changes first. Importing overwrites matching SVGs and keeps missing icons.
+
+```sh
+bun run import:icons ~/Downloads/snappy-icons --dry-run
+bun run import:icons ~/Downloads/snappy-icons
+bun run build
+```
+
+The importer skips the top-level `logo/` folder and saves each remaining SVG
+by filename. For example,
+`arrow/arrow-down.svg` becomes `icons/arrow-down.svg` with
+`iconMetadata['arrow-down'].category` set to `arrow`. The first folder sets the
+category. Files at the export root keep their existing category.
+
+The importer preserves keywords, descriptions and catalogue order. It appends
+new icons to `packages/snappy-icons/metadata.json` with an empty `keywords`
+array for you to fill in. It rejects duplicate filenames, conflicting component names and
+unsupported SVGs before writing files. Use the SVG format below.
 
 ### Add an icon
 
@@ -140,6 +171,6 @@ bun run test
 
 ### Checks
 
-- `bun run typecheck` checks the library and Expo app after a build.
-- `bun run lint` checks the library.
-- `bun run test` runs the library's Bun tests.
+- `bun run typecheck` checks the library, Expo app and website after a build.
+- `bun run lint` checks the library and website.
+- `bun run test` runs the library and website tests.

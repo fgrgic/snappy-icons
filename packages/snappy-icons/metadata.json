@@ -5,247 +5,381 @@
       "finger",
       "hand",
       "thanos",
-      "logo"
+      "logo",
+      "gesture",
+      "finger snap"
     ],
-    "description": "Fingers snapping"
+    "description": "Fingers snapping",
+    "category": "general"
   },
   "arrow-big-down": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "descend",
+      "move down"
+    ],
+    "category": "arrow"
   },
   "arrow-big-left": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "back",
+      "previous"
+    ],
+    "category": "arrow"
   },
   "arrow-big-right": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "next",
+      "forward"
+    ],
+    "category": "arrow"
   },
   "arrow-big-up": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "ascend",
+      "move up"
+    ],
+    "category": "arrow"
   },
   "arrow-down-left": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "diagonal",
+      "southwest"
+    ],
+    "category": "arrow"
   },
   "arrow-down-right": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "diagonal",
+      "southeast"
+    ],
+    "category": "arrow"
   },
   "arrow-down": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "descend",
+      "move down"
+    ],
+    "category": "arrow"
   },
   "arrow-left": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "back",
+      "previous"
+    ],
+    "category": "arrow"
   },
   "arrow-right": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "next",
+      "forward"
+    ],
+    "category": "arrow"
   },
   "arrow-up-left": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "diagonal",
+      "northwest"
+    ],
+    "category": "arrow"
   },
   "arrow-up-right": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "diagonal",
+      "northeast"
+    ],
+    "category": "arrow"
   },
   "arrow-up": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "ascend",
+      "move up"
+    ],
+    "category": "arrow"
   },
   "arrows-down-up": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "swap",
+      "sort",
+      "vertical",
+      "exchange"
+    ],
+    "category": "arrow"
   },
   "arrows-left-right": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "swap",
+      "horizontal",
+      "exchange",
+      "transfer"
+    ],
+    "category": "arrow"
   },
   "arrows-right-left": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "swap",
+      "horizontal",
+      "exchange",
+      "transfer"
+    ],
+    "category": "arrow"
   },
   "arrows-up-down": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "swap",
+      "sort",
+      "vertical",
+      "exchange"
+    ],
+    "category": "arrow"
   },
   "chevron-down": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "caret",
+      "dropdown",
+      "expand"
+    ],
+    "category": "arrow"
   },
   "chevron-left": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "caret",
+      "back",
+      "previous"
+    ],
+    "category": "arrow"
   },
   "chevron-right": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "caret",
+      "next",
+      "forward"
+    ],
+    "category": "arrow"
   },
   "chevron-small-down": {
     "keywords": [
       "arrow",
       "chevron",
-      "caret"
-    ]
+      "caret",
+      "dropdown",
+      "expand"
+    ],
+    "category": "arrow"
   },
   "chevron-small-left": {
     "keywords": [
       "arrow",
       "chevron",
-      "caret"
-    ]
+      "caret",
+      "back",
+      "previous"
+    ],
+    "category": "arrow"
   },
   "chevron-small-right": {
     "keywords": [
       "arrow",
       "chevron",
-      "caret"
-    ]
+      "caret",
+      "next",
+      "forward"
+    ],
+    "category": "arrow"
   },
   "chevron-small-up": {
     "keywords": [
       "arrow",
       "chevron",
-      "caret"
-    ]
+      "caret",
+      "collapse"
+    ],
+    "category": "arrow"
   },
   "chevron-up": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "caret",
+      "collapse"
+    ],
+    "category": "arrow"
   },
   "chevrons-down": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "double",
+      "bottom"
+    ],
+    "category": "arrow"
   },
   "chevrons-left": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "double",
+      "first page"
+    ],
+    "category": "arrow"
   },
   "chevrons-right": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "double",
+      "last page"
+    ],
+    "category": "arrow"
   },
   "chevrons-up": {
     "keywords": [
       "arrow",
-      "chevron"
-    ]
+      "chevron",
+      "double",
+      "top"
+    ],
+    "category": "arrow"
   },
   "bank": {
     "keywords": [
       "institution",
       "building",
-      "money"
-    ]
+      "money",
+      "finance",
+      "courthouse",
+      "museum"
+    ],
+    "category": "building"
   },
   "home": {
     "keywords": [
       "house",
       "building",
-      "shack"
-    ]
+      "shack",
+      "homepage",
+      "main"
+    ],
+    "category": "building"
   },
   "calendar-1": {
     "keywords": [
       "event",
-      "schedule"
-    ]
+      "schedule",
+      "date",
+      "appointment"
+    ],
+    "category": "calendar"
   },
   "calendar-9": {
     "keywords": [
       "event",
-      "schedule"
-    ]
+      "schedule",
+      "date",
+      "appointment"
+    ],
+    "category": "calendar"
   },
   "calendar-event": {
     "keywords": [
       "event",
-      "schedule"
-    ]
+      "schedule",
+      "date",
+      "appointment",
+      "meeting",
+      "reminder"
+    ],
+    "category": "calendar"
   },
   "calendar-minus": {
     "keywords": [
       "event",
       "schedule",
-      "remove"
-    ]
+      "remove",
+      "date",
+      "appointment",
+      "cancel"
+    ],
+    "category": "calendar"
   },
   "calendar-plus": {
     "keywords": [
       "event",
       "schedule",
-      "add"
-    ]
+      "add",
+      "date",
+      "appointment",
+      "new event"
+    ],
+    "category": "calendar"
   },
   "calendar": {
     "keywords": [
       "event",
-      "schedule"
-    ]
+      "schedule",
+      "date",
+      "appointment"
+    ],
+    "category": "calendar"
   },
   "bar-chart-2": {
     "keywords": [
       "math",
       "graph",
-      "stocks"
-    ]
+      "stocks",
+      "analytics",
+      "statistics",
+      "histogram"
+    ],
+    "category": "chart"
   },
   "bar-chart": {
     "keywords": [
       "math",
       "graph",
-      "stocks"
-    ]
+      "stocks",
+      "analytics",
+      "statistics",
+      "histogram"
+    ],
+    "category": "chart"
   },
   "line-chart-down-2": {
     "keywords": [
@@ -253,8 +387,13 @@
       "graph",
       "stocks",
       "decrease",
-      "plummet"
-    ]
+      "plummet",
+      "analytics",
+      "trend down",
+      "trending down",
+      "decline"
+    ],
+    "category": "chart"
   },
   "line-chart-down": {
     "keywords": [
@@ -262,111 +401,174 @@
       "graph",
       "stocks",
       "decrease",
-      "plummet"
-    ]
+      "plummet",
+      "analytics",
+      "trend down",
+      "trending down",
+      "decline"
+    ],
+    "category": "chart"
   },
   "line-chart-up-2": {
     "keywords": [
       "math",
       "graph",
       "stocks",
-      "increase"
-    ]
+      "increase",
+      "analytics",
+      "trend up",
+      "trending up",
+      "growth"
+    ],
+    "category": "chart"
   },
   "line-chart-up": {
     "keywords": [
       "math",
       "graph",
       "stocks",
-      "increase"
-    ]
+      "increase",
+      "analytics",
+      "trend up",
+      "trending up",
+      "growth"
+    ],
+    "category": "chart"
   },
   "pie-chart": {
     "keywords": [
       "math",
       "graph",
-      "stocks"
-    ]
+      "stocks",
+      "analytics",
+      "statistics",
+      "percentage"
+    ],
+    "category": "chart"
   },
   "archive": {
     "keywords": [
       "save",
       "storage",
       "mail",
-      "files"
-    ]
+      "files",
+      "box",
+      "backup"
+    ],
+    "category": "communication"
   },
   "at-sign": {
     "keywords": [
       "mail",
       "email",
-      "monkey"
-    ]
+      "monkey",
+      "mention",
+      "username",
+      "@"
+    ],
+    "category": "communication"
   },
   "bell-mute": {
     "keywords": [
       "notification",
       "ring",
       "sound",
-      "silent"
-    ]
+      "silent",
+      "alert",
+      "reminder",
+      "bell off",
+      "do not disturb",
+      "notifications off"
+    ],
+    "category": "communication"
   },
   "bell-notification": {
     "keywords": [
       "notification",
       "ring",
-      "sound"
-    ]
+      "sound",
+      "alert",
+      "reminder",
+      "unread",
+      "new"
+    ],
+    "category": "communication"
   },
   "bell-ring": {
     "keywords": [
       "notification",
       "ring",
       "sound",
-      "loud"
-    ]
+      "loud",
+      "alert",
+      "reminder",
+      "alarm"
+    ],
+    "category": "communication"
   },
   "bell": {
     "keywords": [
       "notification",
       "ring",
-      "sound"
-    ]
+      "sound",
+      "alert",
+      "reminder"
+    ],
+    "category": "communication"
   },
   "bluetooth": {
     "keywords": [
       "connection",
       "establish",
-      "accessory"
-    ]
+      "accessory",
+      "wireless",
+      "pair"
+    ],
+    "category": "communication"
   },
   "call-forward": {
     "keywords": [
-      "phone"
-    ]
+      "phone",
+      "redirect",
+      "telephone"
+    ],
+    "category": "communication"
   },
   "call-hangup": {
     "keywords": [
       "phone",
       "end",
-      "stop"
-    ]
+      "stop",
+      "hang up",
+      "decline",
+      "disconnect"
+    ],
+    "category": "communication"
   },
   "call-incoming": {
     "keywords": [
       "phone",
-      "ringing"
-    ]
+      "ringing",
+      "receive",
+      "answer"
+    ],
+    "category": "communication"
   },
   "call-missed": {
     "keywords": [
-      "phone"
-    ]
+      "phone",
+      "unanswered",
+      "history"
+    ],
+    "category": "communication"
   },
   "call-outgoing": {
     "keywords": [
-      "phone"
-    ]
+      "phone",
+      "dial",
+      "history"
+    ],
+    "category": "communication"
   },
   "chat-2": {
     "keywords": [
@@ -374,8 +576,12 @@
       "bubble",
       "typing",
       "talking",
-      "speaking"
-    ]
+      "speaking",
+      "comment",
+      "conversation",
+      "speech bubble"
+    ],
+    "category": "communication"
   },
   "chat-active": {
     "keywords": [
@@ -383,8 +589,14 @@
       "bubble",
       "typing",
       "talking",
-      "speaking"
-    ]
+      "speaking",
+      "comment",
+      "conversation",
+      "speech bubble",
+      "unread",
+      "notification"
+    ],
+    "category": "communication"
   },
   "chat": {
     "keywords": [
@@ -392,117 +604,172 @@
       "bubble",
       "typing",
       "talking",
-      "speaking"
-    ]
+      "speaking",
+      "comment",
+      "conversation",
+      "speech bubble"
+    ],
+    "category": "communication"
   },
   "forward": {
     "keywords": [
       "mail",
-      "redo"
-    ]
+      "redo",
+      "email",
+      "send"
+    ],
+    "category": "communication"
   },
   "inbox-2": {
     "keywords": [
       "mail",
       "email",
       "communication",
-      "box"
-    ]
+      "box",
+      "receive",
+      "tray"
+    ],
+    "category": "communication"
   },
   "inbox": {
     "keywords": [
       "mail",
       "email",
       "communication",
-      "box"
-    ]
+      "box",
+      "receive",
+      "tray"
+    ],
+    "category": "communication"
   },
   "inboxes": {
     "keywords": [
       "mail",
       "email",
       "communication",
-      "box"
-    ]
+      "box",
+      "receive",
+      "tray"
+    ],
+    "category": "communication"
   },
   "mail-open": {
     "keywords": [
       "mail",
       "email",
       "communication",
-      "box"
-    ]
+      "box",
+      "envelope",
+      "letter",
+      "read"
+    ],
+    "category": "communication"
   },
   "mail": {
     "keywords": [
       "mail",
       "email",
       "communication",
-      "box"
-    ]
+      "box",
+      "envelope",
+      "letter"
+    ],
+    "category": "communication"
   },
   "microphone-off": {
     "keywords": [
       "mute",
       "talk",
       "call",
-      "audio"
-    ]
+      "audio",
+      "mic",
+      "voice",
+      "record",
+      "mic off",
+      "disabled"
+    ],
+    "category": "communication"
   },
   "microphone": {
     "keywords": [
       "talk",
       "call",
-      "audio"
-    ]
+      "audio",
+      "mic",
+      "voice",
+      "record"
+    ],
+    "category": "communication"
   },
   "outbox": {
     "keywords": [
       "mail",
       "email",
       "communication",
-      "box"
-    ]
+      "box",
+      "sent",
+      "outgoing"
+    ],
+    "category": "communication"
   },
   "phone": {
     "keywords": [
       "call",
-      "conversation"
-    ]
+      "conversation",
+      "telephone",
+      "dial",
+      "handset"
+    ],
+    "category": "communication"
   },
   "reply-all": {
     "keywords": [
       "mail",
       "communication",
-      "chat"
-    ]
+      "chat",
+      "respond",
+      "email"
+    ],
+    "category": "communication"
   },
   "reply": {
     "keywords": [
       "mail",
       "communication",
       "chat",
-      "undo"
-    ]
+      "undo",
+      "respond",
+      "email"
+    ],
+    "category": "communication"
   },
   "send": {
     "keywords": [
       "message",
-      "mail"
-    ]
+      "mail",
+      "paper plane",
+      "submit"
+    ],
+    "category": "communication"
   },
   "vibrate": {
     "keywords": [
       "mute",
       "haptic",
-      "notification"
-    ]
+      "notification",
+      "vibration",
+      "phone"
+    ],
+    "category": "communication"
   },
   "voicemail": {
     "keywords": [
       "missed",
-      "call"
-    ]
+      "call",
+      "voice message",
+      "recording"
+    ],
+    "category": "communication"
   },
   "wifi-off": {
     "keywords": [
@@ -512,8 +779,12 @@
       "wlan",
       "signal",
       "low",
-      "disabled"
-    ]
+      "disabled",
+      "wi-fi",
+      "offline",
+      "disconnected"
+    ],
+    "category": "communication"
   },
   "wifi": {
     "keywords": [
@@ -522,70 +793,108 @@
       "network",
       "wlan",
       "signal",
-      "connected"
-    ]
+      "connected",
+      "wi-fi",
+      "online"
+    ],
+    "category": "communication"
   },
   "airpods-case": {
     "keywords": [
       "device",
       "earphones",
-      "apple"
-    ]
+      "apple",
+      "earbuds",
+      "charging case"
+    ],
+    "category": "device"
   },
   "airpods-pro-case": {
     "keywords": [
       "device",
       "earphones",
       "apple",
-      "pro"
-    ]
+      "pro",
+      "earbuds",
+      "charging case"
+    ],
+    "category": "device"
   },
   "battery-charging": {
     "keywords": [
       "device",
       "electricity",
-      "power"
-    ]
+      "power",
+      "energy",
+      "charge"
+    ],
+    "category": "device"
   },
   "battery-full": {
     "keywords": [
       "device",
       "charged",
       "full",
-      "charging"
-    ]
+      "charging",
+      "energy",
+      "power",
+      "charge"
+    ],
+    "category": "device"
   },
   "battery-low": {
     "keywords": [
       "device",
       "empty",
-      "charging"
-    ]
+      "charging",
+      "energy",
+      "power",
+      "charge",
+      "critical"
+    ],
+    "category": "device"
   },
   "battery-mid-high": {
     "keywords": [
       "device",
-      "charging"
-    ]
+      "charging",
+      "energy",
+      "power",
+      "charge",
+      "partial"
+    ],
+    "category": "device"
   },
   "battery-mid-low": {
     "keywords": [
       "device",
-      "charging"
-    ]
+      "charging",
+      "energy",
+      "power",
+      "charge",
+      "partial"
+    ],
+    "category": "device"
   },
   "battery": {
     "keywords": [
       "device",
-      "charging"
-    ]
+      "charging",
+      "energy",
+      "power",
+      "charge"
+    ],
+    "category": "device"
   },
   "calculator": {
     "keywords": [
       "device",
       "math",
-      "calculation"
-    ]
+      "calculation",
+      "numbers",
+      "arithmetic"
+    ],
+    "category": "device"
   },
   "camera": {
     "keywords": [
@@ -595,15 +904,21 @@
       "photography",
       "dslr",
       "slr",
-      "film"
-    ]
+      "film",
+      "capture",
+      "snapshot"
+    ],
+    "category": "device"
   },
   "cellphone": {
     "keywords": [
       "mobile",
       "device",
-      "call"
-    ]
+      "call",
+      "telephone",
+      "handset"
+    ],
+    "category": "device"
   },
   "chip": {
     "keywords": [
@@ -614,15 +929,21 @@
       "processor",
       "cpu",
       "gpu",
-      "soc"
-    ]
+      "soc",
+      "microchip",
+      "hardware"
+    ],
+    "category": "device"
   },
   "clock": {
     "keywords": [
       "device",
       "time",
-      "watch"
-    ]
+      "watch",
+      "history",
+      "hours"
+    ],
+    "category": "device"
   },
   "earphones": {
     "keywords": [
@@ -630,69 +951,100 @@
       "airpods",
       "apple",
       "music",
-      "headphones"
-    ]
+      "headphones",
+      "earbuds",
+      "audio"
+    ],
+    "category": "device"
   },
   "game-controller": {
     "keywords": [
       "device",
-      "gamig",
+      "gaming",
       "playstation",
       "xbox",
-      "nintendo"
-    ]
+      "nintendo",
+      "gamepad",
+      "joystick",
+      "console"
+    ],
+    "category": "device"
   },
   "headphones": {
     "keywords": [
       "device",
       "earphones",
-      "dj"
-    ]
+      "dj",
+      "audio",
+      "music",
+      "headset"
+    ],
+    "category": "device"
   },
   "headphones-2": {
     "keywords": [
       "device",
       "earphones",
-      "dj"
-    ]
+      "dj",
+      "audio",
+      "music",
+      "headset"
+    ],
+    "category": "device"
   },
   "laptop-2": {
     "keywords": [
       "device",
       "macbook",
       "notebook",
-      "netbook"
-    ]
+      "netbook",
+      "computer",
+      "portable"
+    ],
+    "category": "device"
   },
   "laptop": {
     "keywords": [
       "device",
       "macbook",
       "notebook",
-      "netbook"
-    ]
+      "netbook",
+      "computer",
+      "portable"
+    ],
+    "category": "device"
   },
   "monitor": {
     "keywords": [
       "device",
       "computer",
       "tv",
-      "ecran"
-    ]
+      "ecran",
+      "desktop",
+      "display",
+      "screen"
+    ],
+    "category": "device"
   },
   "mouse": {
     "keywords": [
       "device",
       "pointer",
-      "scroll"
-    ]
+      "scroll",
+      "click",
+      "cursor"
+    ],
+    "category": "device"
   },
   "mouse-2": {
     "keywords": [
       "device",
       "pointer",
-      "scroll"
-    ]
+      "scroll",
+      "click",
+      "cursor"
+    ],
+    "category": "device"
   },
   "keyboard": {
     "keywords": [
@@ -702,8 +1054,12 @@
       "notes",
       "device",
       "pointer",
-      "scroll"
-    ]
+      "scroll",
+      "typing",
+      "keys",
+      "input"
+    ],
+    "category": "device"
   },
   "movie-camera-off": {
     "keywords": [
@@ -711,16 +1067,25 @@
       "disable",
       "camera",
       "picture",
-      "record"
-    ]
+      "record",
+      "video",
+      "webcam",
+      "camcorder",
+      "video off"
+    ],
+    "category": "device"
   },
   "movie-camera": {
     "keywords": [
       "device",
       "camera",
       "picture",
-      "record"
-    ]
+      "record",
+      "video",
+      "webcam",
+      "camcorder"
+    ],
+    "category": "device"
   },
   "nintendo-switch": {
     "keywords": [
@@ -730,16 +1095,22 @@
       "controller",
       "zelda",
       "mario",
-      "pokemon"
-    ]
+      "pokemon",
+      "console",
+      "handheld"
+    ],
+    "category": "device"
   },
   "smartphone-2": {
     "keywords": [
       "device",
       "iphone",
       "android",
-      "ios"
-    ]
+      "ios",
+      "mobile",
+      "cellphone"
+    ],
+    "category": "device"
   },
   "smartphone": {
     "keywords": [
@@ -747,23 +1118,32 @@
       "iphone",
       "android",
       "ios",
-      "apple"
-    ]
+      "apple",
+      "mobile",
+      "cellphone"
+    ],
+    "category": "device"
   },
   "smartphones": {
     "keywords": [
       "devices",
       "iphone",
-      "android"
-    ]
+      "android",
+      "mobile",
+      "cellphone"
+    ],
+    "category": "device"
   },
   "smartwatch": {
     "keywords": [
       "device",
       "time",
       "clock",
-      "watch"
-    ]
+      "watch",
+      "wearable",
+      "fitness"
+    ],
+    "category": "device"
   },
   "speaker": {
     "keywords": [
@@ -771,28 +1151,40 @@
       "music",
       "loud",
       "sound",
-      "public announcement"
-    ]
+      "public announcement",
+      "audio",
+      "loudspeaker"
+    ],
+    "category": "device"
   },
   "stopwatch": {
     "keywords": [
       "device",
       "time",
       "fast",
-      "running"
-    ]
+      "running",
+      "timer",
+      "countdown"
+    ],
+    "category": "device"
   },
   "tablet-2": {
     "keywords": [
       "device",
-      "ipad"
-    ]
+      "ipad",
+      "touchscreen",
+      "screen"
+    ],
+    "category": "device"
   },
   "tablet": {
     "keywords": [
       "device",
-      "ipad"
-    ]
+      "ipad",
+      "touchscreen",
+      "screen"
+    ],
+    "category": "device"
   },
   "tv": {
     "keywords": [
@@ -800,15 +1192,21 @@
       "retro",
       "antenna",
       "television",
-      "program"
-    ]
+      "program",
+      "screen",
+      "broadcast"
+    ],
+    "category": "device"
   },
   "watch": {
     "keywords": [
       "device",
       "clock",
-      "time"
-    ]
+      "time",
+      "wristwatch",
+      "wearable"
+    ],
+    "category": "device"
   },
   "angry": {
     "keywords": [
@@ -816,8 +1214,11 @@
       "emoji",
       "face",
       "person",
-      "pissed"
-    ]
+      "pissed",
+      "mad",
+      "furious"
+    ],
+    "category": "emotion"
   },
   "dead": {
     "keywords": [
@@ -827,8 +1228,10 @@
       "person",
       "wasted",
       "destroyed",
-      "faint"
-    ]
+      "faint",
+      "knocked out"
+    ],
+    "category": "emotion"
   },
   "frown": {
     "keywords": [
@@ -837,8 +1240,11 @@
       "face",
       "person",
       "sad",
-      "disappointed"
-    ]
+      "disappointed",
+      "unhappy",
+      "upset"
+    ],
+    "category": "emotion"
   },
   "grin": {
     "keywords": [
@@ -848,8 +1254,11 @@
       "person",
       "happy",
       "smiling",
-      "laughing"
-    ]
+      "laughing",
+      "joy",
+      "smiley"
+    ],
+    "category": "emotion"
   },
   "meh": {
     "keywords": [
@@ -857,9 +1266,12 @@
       "emoji",
       "face",
       "person",
-      "indiferent",
-      "bored"
-    ]
+      "indifferent",
+      "bored",
+      "neutral",
+      "unimpressed"
+    ],
+    "category": "emotion"
   },
   "smile": {
     "keywords": [
@@ -868,8 +1280,11 @@
       "face",
       "person",
       "happy",
-      "laughing"
-    ]
+      "laughing",
+      "smiley",
+      "joy"
+    ],
+    "category": "emotion"
   },
   "smirk": {
     "keywords": [
@@ -878,8 +1293,10 @@
       "face",
       "person",
       "planning",
-      "plotting"
-    ]
+      "plotting",
+      "sly"
+    ],
+    "category": "emotion"
   },
   "surprise": {
     "keywords": [
@@ -889,8 +1306,11 @@
       "person",
       "shocked",
       "impressed",
-      "wow"
-    ]
+      "wow",
+      "amazed",
+      "gasp"
+    ],
+    "category": "emotion"
   },
   "suspicious": {
     "keywords": [
@@ -900,8 +1320,11 @@
       "person",
       "thinking",
       "eyebrow",
-      "raise"
-    ]
+      "raise",
+      "doubt",
+      "skeptical"
+    ],
+    "category": "emotion"
   },
   "sweat": {
     "keywords": [
@@ -910,8 +1333,11 @@
       "face",
       "person",
       "exhausted",
-      "exercising"
-    ]
+      "exercising",
+      "nervous",
+      "anxious"
+    ],
+    "category": "emotion"
   },
   "tear-smiling": {
     "keywords": [
@@ -920,8 +1346,10 @@
       "face",
       "person",
       "happy",
-      "phew"
-    ]
+      "phew",
+      "relieved"
+    ],
+    "category": "emotion"
   },
   "tear": {
     "keywords": [
@@ -930,8 +1358,11 @@
       "face",
       "person",
       "sad",
-      "frown"
-    ]
+      "frown",
+      "cry",
+      "crying"
+    ],
+    "category": "emotion"
   },
   "tongue": {
     "keywords": [
@@ -940,8 +1371,10 @@
       "face",
       "person",
       "teasing",
-      "playful"
-    ]
+      "playful",
+      "silly"
+    ],
+    "category": "emotion"
   },
   "wink": {
     "keywords": [
@@ -949,8 +1382,10 @@
       "emoji",
       "face",
       "person",
-      "flirting"
-    ]
+      "flirting",
+      "playful"
+    ],
+    "category": "emotion"
   },
   "document": {
     "keywords": [
@@ -958,110 +1393,167 @@
       "text",
       "word",
       "docs",
-      "pages"
-    ]
+      "pages",
+      "page",
+      "article"
+    ],
+    "category": "file"
   },
   "file-minus": {
     "keywords": [
       "file",
       "text",
       "delete",
-      "remove"
-    ]
+      "remove",
+      "document",
+      "page"
+    ],
+    "category": "file"
   },
   "file-plus": {
     "keywords": [
       "file",
       "text",
       "add",
-      "create"
-    ]
+      "create",
+      "document",
+      "page",
+      "new file"
+    ],
+    "category": "file"
   },
   "file": {
     "keywords": [
       "file",
-      "text"
-    ]
+      "text",
+      "document",
+      "page"
+    ],
+    "category": "file"
   },
   "files": {
     "keywords": [
       "folder",
       "directory",
-      "duplicate"
-    ]
+      "duplicate",
+      "documents",
+      "pages"
+    ],
+    "category": "file"
   },
   "folder-minus": {
     "keywords": [
       "folder",
       "directory",
       "delete",
-      "remove"
-    ]
+      "remove",
+      "files",
+      "storage"
+    ],
+    "category": "file"
   },
   "folder-plus": {
     "keywords": [
       "folder",
       "directory",
       "add",
-      "create"
-    ]
+      "create",
+      "files",
+      "storage",
+      "new folder"
+    ],
+    "category": "file"
   },
   "folder": {
     "keywords": [
       "folder",
-      "directory"
-    ]
+      "directory",
+      "files",
+      "storage"
+    ],
+    "category": "file"
   },
   "airplay": {
     "keywords": [
       "cast",
-      "apple"
-    ]
+      "apple",
+      "mirror",
+      "stream",
+      "screen"
+    ],
+    "category": "general"
   },
   "alert-circle": {
     "keywords": [
       "warning",
       "attention",
-      "notification"
-    ]
+      "notification",
+      "exclamation",
+      "error",
+      "danger"
+    ],
+    "category": "general"
   },
   "alert-octogon": {
     "keywords": [
       "warning",
       "attention",
-      "notification"
-    ]
+      "notification",
+      "exclamation",
+      "error",
+      "danger",
+      "octagon",
+      "stop"
+    ],
+    "category": "general"
   },
   "alert-triangle": {
     "keywords": [
       "warning",
       "attention",
-      "notification"
-    ]
+      "notification",
+      "exclamation",
+      "error",
+      "danger",
+      "caution"
+    ],
+    "category": "general"
   },
   "align-center": {
     "keywords": [
       "text",
-      "paragraph"
-    ]
+      "paragraph",
+      "alignment",
+      "format"
+    ],
+    "category": "general"
   },
   "align-justify": {
     "keywords": [
       "text",
-      "paragraph"
-    ]
+      "paragraph",
+      "alignment",
+      "format"
+    ],
+    "category": "general"
   },
   "align-left": {
     "keywords": [
       "text",
-      "paragraph"
-    ]
+      "paragraph",
+      "alignment",
+      "format"
+    ],
+    "category": "general"
   },
   "align-right": {
     "keywords": [
       "text",
-      "paragraph"
-    ]
+      "paragraph",
+      "alignment",
+      "format"
+    ],
+    "category": "general"
   },
   "award": {
     "keywords": [
@@ -1069,147 +1561,252 @@
       "congratulations",
       "medal",
       "trophy",
-      "first"
-    ]
+      "first",
+      "badge",
+      "achievement"
+    ],
+    "category": "general"
   },
   "book": {
     "keywords": [
       "text",
       "notebook",
       "publication",
-      "journal"
-    ]
+      "journal",
+      "read",
+      "library",
+      "education"
+    ],
+    "category": "general"
   },
   "bookmark": {
     "keywords": [
-      "favorite"
-    ]
+      "favorite",
+      "save",
+      "reading list"
+    ],
+    "category": "general"
   },
   "bullet-large": {
     "keywords": [
       "list",
-      "ul"
-    ]
+      "ul",
+      "dot",
+      "point"
+    ],
+    "category": "general"
   },
   "bullet-small": {
     "keywords": [
       "list",
-      "ul"
-    ]
+      "ul",
+      "dot",
+      "point"
+    ],
+    "category": "general"
   },
   "bullet": {
     "keywords": [
       "list",
-      "ul"
-    ]
+      "ul",
+      "dot",
+      "point"
+    ],
+    "category": "general"
   },
   "cast": {
     "keywords": [
       "airplay",
-      "google"
-    ]
+      "google",
+      "mirror",
+      "stream",
+      "screen"
+    ],
+    "category": "general"
   },
   "check-circle": {
     "keywords": [
       "complete",
-      "finished"
-    ]
+      "finished",
+      "tick",
+      "done",
+      "confirm",
+      "success",
+      "verified",
+      "approved"
+    ],
+    "category": "general"
   },
   "check-double": {
     "keywords": [
       "complete",
       "finished",
       "read",
-      "delivered"
-    ]
+      "delivered",
+      "tick",
+      "done",
+      "confirm",
+      "success"
+    ],
+    "category": "general"
   },
   "check-square": {
     "keywords": [
       "complete",
       "finished",
-      "todo"
-    ]
+      "todo",
+      "tick",
+      "done",
+      "confirm",
+      "success",
+      "checkbox",
+      "task",
+      "checked"
+    ],
+    "category": "general"
   },
   "check": {
     "keywords": [
       "complete",
       "finished",
       "sent",
-      "delivered"
-    ]
+      "delivered",
+      "tick",
+      "done",
+      "confirm",
+      "success"
+    ],
+    "category": "general"
   },
   "circle-small": {
     "keywords": [
-      "shape"
-    ]
+      "shape",
+      "round",
+      "radio"
+    ],
+    "category": "general"
   },
   "circle": {
     "keywords": [
-      "shape"
-    ]
+      "shape",
+      "round",
+      "radio"
+    ],
+    "category": "general"
   },
   "clipboard": {
     "keywords": [
       "copy",
       "cut",
-      "paste"
-    ]
+      "paste",
+      "notes",
+      "board"
+    ],
+    "category": "general"
   },
-  "cloud-download": {},
-  "cloud-upload": {},
+  "cloud-download": {
+    "keywords": [
+      "backup",
+      "restore",
+      "save",
+      "cloud storage"
+    ],
+    "category": "general"
+  },
+  "cloud-upload": {
+    "keywords": [
+      "backup",
+      "sync",
+      "cloud storage"
+    ],
+    "category": "general"
+  },
   "command": {
     "keywords": [
       "cmd",
       "key",
       "keyboard",
-      "shortcut"
-    ]
+      "shortcut",
+      "mac",
+      "hotkey"
+    ],
+    "category": "general"
   },
   "cookie": {
     "keywords": [
       "gdpr",
       "privacy",
-      "snack"
-    ]
+      "snack",
+      "consent",
+      "tracking"
+    ],
+    "category": "general"
   },
   "copy": {
     "keywords": [
       "clipboard",
       "paste",
-      "cut"
-    ]
+      "cut",
+      "duplicate",
+      "clone"
+    ],
+    "category": "general"
   },
   "copyright": {
     "keywords": [
       "registered",
-      "c-circle"
-    ]
+      "c-circle",
+      "license",
+      "rights"
+    ],
+    "category": "general"
   },
   "crop": {
     "keywords": [
       "edit",
       "trim",
-      "picture"
-    ]
+      "picture",
+      "resize",
+      "image"
+    ],
+    "category": "general"
   },
   "crosshair": {
     "keywords": [
       "aim",
       "precise",
-      "hunt"
-    ]
+      "hunt",
+      "target",
+      "focus"
+    ],
+    "category": "general"
   },
   "divide": {
     "keywords": [
       "math",
-      "division"
-    ]
+      "division",
+      "arithmetic",
+      "quotient"
+    ],
+    "category": "general"
   },
-  "download": {},
+  "download": {
+    "keywords": [
+      "save",
+      "export",
+      "receive",
+      "file transfer"
+    ],
+    "category": "general"
+  },
   "earth": {
     "keywords": [
-      "globe"
-    ]
+      "globe",
+      "world",
+      "planet",
+      "international"
+    ],
+    "category": "general"
   },
   "edit-2": {
     "keywords": [
@@ -1217,16 +1814,24 @@
       "pencil",
       "draw",
       "write",
-      "apple"
-    ]
+      "apple",
+      "modify",
+      "rename",
+      "compose"
+    ],
+    "category": "general"
   },
   "edit-3": {
     "keywords": [
       "pen",
       "pencil",
       "draw",
-      "write"
-    ]
+      "write",
+      "modify",
+      "rename",
+      "compose"
+    ],
+    "category": "general"
   },
   "edit": {
     "keywords": [
@@ -1234,246 +1839,383 @@
       "pencil",
       "draw",
       "write",
-      "apple"
-    ]
+      "apple",
+      "modify",
+      "rename",
+      "compose"
+    ],
+    "category": "general"
   },
   "external-link": {
     "keywords": [
       "share",
       "open",
       "link",
-      "url"
-    ]
+      "url",
+      "new tab",
+      "open in new window"
+    ],
+    "category": "general"
   },
   "face-id": {
     "keywords": [
       "authentication",
-      "passcode"
-    ]
+      "passcode",
+      "biometric",
+      "face recognition",
+      "scan"
+    ],
+    "category": "general"
   },
   "feed": {
     "keywords": [
       "rss",
-      "updates"
-    ]
+      "updates",
+      "news",
+      "subscribe"
+    ],
+    "category": "general"
   },
-  "filter": {},
+  "filter": {
+    "keywords": [
+      "funnel",
+      "refine",
+      "criteria"
+    ],
+    "category": "general"
+  },
   "fingerprint": {
     "keywords": [
       "authentication",
-      "passcode"
-    ]
+      "passcode",
+      "biometric",
+      "touch id",
+      "security"
+    ],
+    "category": "general"
   },
   "flag": {
     "keywords": [
-      "country"
-    ]
+      "country",
+      "report",
+      "mark"
+    ],
+    "category": "general"
   },
   "full-screen": {
     "keywords": [
-      "maximize"
-    ]
+      "maximize",
+      "fullscreen",
+      "expand"
+    ],
+    "category": "general"
   },
   "gift": {
     "keywords": [
       "present",
-      "christmas"
-    ]
+      "christmas",
+      "reward",
+      "birthday"
+    ],
+    "category": "general"
   },
   "globe": {
     "keywords": [
-      "earth"
-    ]
+      "earth",
+      "world",
+      "planet",
+      "international",
+      "internet",
+      "language",
+      "web"
+    ],
+    "category": "general"
   },
   "heart-filled": {
     "keywords": [
       "like",
       "wishlist",
       "rate",
-      "love"
-    ]
+      "love",
+      "favorite",
+      "favourite"
+    ],
+    "category": "general"
   },
   "heart": {
     "keywords": [
       "like",
       "wishlist",
       "rate",
-      "love"
-    ]
+      "love",
+      "favorite",
+      "favourite"
+    ],
+    "category": "general"
   },
   "image": {
     "keywords": [
       "picture",
       "artwork",
-      "placeholder"
-    ]
+      "placeholder",
+      "photo",
+      "landscape",
+      "gallery"
+    ],
+    "category": "general"
   },
   "indent": {
     "keywords": [
       "text",
-      "paragraph"
-    ]
+      "paragraph",
+      "increase indent"
+    ],
+    "category": "general"
   },
   "info": {
     "keywords": [
       "about",
-      "more"
-    ]
+      "more",
+      "information",
+      "details"
+    ],
+    "category": "general"
   },
   "key": {
     "keywords": [
       "unlock",
-      "lock"
-    ]
+      "lock",
+      "password",
+      "access"
+    ],
+    "category": "general"
   },
   "layers": {
     "keywords": [
-      "arrange"
-    ]
+      "arrange",
+      "stack",
+      "overlay"
+    ],
+    "category": "general"
   },
   "link-2": {
     "keywords": [
       "url",
       "uri",
-      "connect"
-    ]
+      "connect",
+      "chain",
+      "hyperlink"
+    ],
+    "category": "general"
   },
   "link": {
     "keywords": [
       "url",
       "uri",
-      "connect"
-    ]
+      "connect",
+      "chain",
+      "hyperlink"
+    ],
+    "category": "general"
   },
   "list": {
     "keywords": [
       "ul",
       "reminders",
-      "todo"
-    ]
+      "todo",
+      "checklist",
+      "items"
+    ],
+    "category": "general"
   },
   "loading": {
     "keywords": [
       "circle",
-      "star"
-    ]
+      "star",
+      "spinner",
+      "progress",
+      "wait"
+    ],
+    "category": "general"
   },
   "lock": {
     "keywords": [
-      "unlock"
-    ]
+      "unlock",
+      "padlock",
+      "secure",
+      "private"
+    ],
+    "category": "general"
   },
   "log-in": {
     "keywords": [
       "sign in",
       "sign up",
-      "enter"
-    ]
+      "enter",
+      "login",
+      "signin",
+      "authentication"
+    ],
+    "category": "general"
   },
   "log-out": {
     "keywords": [
       "sign out",
       "exit",
-      "leave"
-    ]
+      "leave",
+      "logout",
+      "signout"
+    ],
+    "category": "general"
   },
   "magnifier": {
     "keywords": [
       "zoom",
-      "search"
-    ]
+      "search",
+      "find",
+      "lookup",
+      "magnifying glass"
+    ],
+    "category": "general"
   },
   "maximize": {
     "keywords": [
-      "full screen"
-    ]
+      "full screen",
+      "fullscreen",
+      "expand"
+    ],
+    "category": "general"
   },
   "menu-2": {
     "keywords": [
       "more",
-      "hamburger"
-    ]
+      "hamburger",
+      "navigation",
+      "bars"
+    ],
+    "category": "general"
   },
   "menu-3": {
     "keywords": [
       "more",
-      "hamburger"
-    ]
+      "hamburger",
+      "navigation",
+      "bars"
+    ],
+    "category": "general"
   },
   "menu": {
     "keywords": [
       "more",
-      "hamburger"
-    ]
+      "hamburger",
+      "navigation",
+      "bars"
+    ],
+    "category": "general"
   },
   "minimize": {
     "keywords": [
-      "decrease"
-    ]
+      "decrease",
+      "collapse",
+      "shrink"
+    ],
+    "category": "general"
   },
   "minus": {
     "keywords": [
       "math",
       "remove",
-      "delete"
-    ]
+      "delete",
+      "subtract",
+      "less"
+    ],
+    "category": "general"
   },
   "more-vertical": {
     "keywords": [
       "menu",
-      "kebab"
-    ]
+      "kebab",
+      "ellipsis",
+      "dots",
+      "options"
+    ],
+    "category": "general"
   },
   "more": {
     "keywords": [
       "menu",
-      "meatballs"
-    ]
+      "meatballs",
+      "ellipsis",
+      "dots",
+      "more horizontal",
+      "options"
+    ],
+    "category": "general"
   },
   "move": {
     "keywords": [
-      "rearrange"
-    ]
+      "rearrange",
+      "drag",
+      "pan"
+    ],
+    "category": "general"
   },
   "numpad": {
     "keywords": [
       "passcode",
       "password",
       "input",
-      "number"
-    ]
+      "number",
+      "keypad",
+      "pin"
+    ],
+    "category": "general"
   },
   "outdent": {
     "keywords": [
       "text",
       "paragraph",
-      "dedent"
-    ]
+      "dedent",
+      "decrease indent"
+    ],
+    "category": "general"
   },
   "paperclip": {
     "keywords": [
       "connect",
       "attachment",
-      "attach"
-    ]
+      "attach",
+      "clip",
+      "file"
+    ],
+    "category": "general"
   },
   "percent": {
     "keywords": [
-      "math"
-    ]
+      "math",
+      "discount",
+      "sale"
+    ],
+    "category": "general"
   },
   "permille": {
     "keywords": [
-      "math"
-    ]
+      "math",
+      "per mille",
+      "thousand"
+    ],
+    "category": "general"
   },
   "plus": {
     "keywords": [
       "math",
       "more",
       "add",
-      "addition"
-    ]
+      "addition",
+      "new",
+      "create"
+    ],
+    "category": "general"
   },
   "question-circle": {
     "keywords": [
@@ -1481,171 +2223,277 @@
       "missing",
       "info",
       "QA",
-      "FAQ"
-    ]
+      "FAQ",
+      "help",
+      "help circle",
+      "support"
+    ],
+    "category": "general"
   },
   "rearrange": {
     "keywords": [
-      "arrange"
-    ]
+      "arrange",
+      "sort",
+      "reorder"
+    ],
+    "category": "general"
   },
   "rectangle-landscape": {
     "keywords": [
       "tablet",
-      "ipad"
-    ]
+      "ipad",
+      "horizontal",
+      "wide"
+    ],
+    "category": "general"
   },
   "rectangle-portrait": {
     "keywords": [
       "tablet",
-      "ipad"
-    ]
+      "ipad",
+      "vertical",
+      "tall"
+    ],
+    "category": "general"
   },
   "refresh-2": {
     "keywords": [
       "reload",
-      "rotate"
-    ]
+      "rotate",
+      "sync",
+      "update",
+      "refresh cw"
+    ],
+    "category": "general"
   },
   "refresh": {
     "keywords": [
       "reload",
-      "rotate"
-    ]
+      "rotate",
+      "retry",
+      "redo",
+      "clockwise"
+    ],
+    "category": "general"
   },
   "resize-diagonal-down-up": {
     "keywords": [
-      "arrange"
-    ]
+      "arrange",
+      "scale",
+      "expand"
+    ],
+    "category": "general"
   },
   "resize-diagonal-up-down": {
     "keywords": [
-      "arrange"
-    ]
+      "arrange",
+      "scale",
+      "expand"
+    ],
+    "category": "general"
   },
   "resize-horizontal": {
     "keywords": [
-      "arrange"
-    ]
+      "arrange",
+      "width",
+      "stretch"
+    ],
+    "category": "general"
   },
   "resize-vertical": {
     "keywords": [
-      "arrange"
-    ]
+      "arrange",
+      "height",
+      "stretch"
+    ],
+    "category": "general"
   },
   "save": {
     "keywords": [
       "diskette",
       "disk",
-      "floppy"
-    ]
+      "floppy",
+      "floppy disk",
+      "store"
+    ],
+    "category": "general"
   },
   "scissors": {
     "keywords": [
       "cut",
-      "move"
-    ]
+      "move",
+      "trim",
+      "split"
+    ],
+    "category": "general"
   },
   "screen-sharing": {
     "keywords": [
       "cast",
-      "airplay"
-    ]
+      "airplay",
+      "mirror",
+      "stream",
+      "screen"
+    ],
+    "category": "general"
   },
   "settings": {
     "keywords": [
       "cogwheel",
       "preferences",
-      "adjust"
-    ]
+      "adjust",
+      "gear",
+      "configuration",
+      "options"
+    ],
+    "category": "general"
   },
   "share": {
     "keywords": [
       "open",
-      "external"
-    ]
+      "external",
+      "send",
+      "export"
+    ],
+    "category": "general"
   },
   "square-small": {
     "keywords": [
       "shape",
-      "rectangle"
-    ]
+      "rectangle",
+      "checkbox",
+      "box"
+    ],
+    "category": "general"
   },
   "square": {
     "keywords": [
       "shape",
-      "rectangle"
-    ]
+      "rectangle",
+      "checkbox",
+      "box"
+    ],
+    "category": "general"
   },
   "star-filled": {
     "keywords": [
       "rate",
       "like",
-      "rated"
-    ]
+      "rated",
+      "favorite",
+      "rating",
+      "review"
+    ],
+    "category": "general"
   },
   "star-half-filled": {
     "keywords": [
       "rate",
       "like",
-      "rated"
-    ]
+      "rated",
+      "favorite",
+      "rating",
+      "review",
+      "half star"
+    ],
+    "category": "general"
   },
   "star": {
     "keywords": [
       "rate",
       "like",
-      "rated"
-    ]
+      "rated",
+      "favorite",
+      "rating",
+      "review"
+    ],
+    "category": "general"
   },
   "target-dart": {
     "keywords": [
       "precise",
-      "dart"
-    ]
+      "dart",
+      "goal",
+      "bullseye",
+      "aim"
+    ],
+    "category": "general"
   },
   "target": {
     "keywords": [
       "precise",
-      "dart"
-    ]
+      "dart",
+      "goal",
+      "bullseye",
+      "aim"
+    ],
+    "category": "general"
   },
   "toggle-left": {
     "keywords": [
       "settings",
       "preferences",
-      "adjust"
-    ]
+      "adjust",
+      "switch",
+      "off",
+      "disabled"
+    ],
+    "category": "general"
   },
   "toggle-right": {
     "keywords": [
       "settings",
       "preferences",
-      "adjust"
-    ]
+      "adjust",
+      "switch",
+      "on",
+      "enabled"
+    ],
+    "category": "general"
   },
   "trash": {
     "keywords": [
       "delete",
       "remove",
-      "throw"
-    ]
+      "throw",
+      "bin",
+      "trash can",
+      "garbage"
+    ],
+    "category": "general"
   },
   "unlock": {
     "keywords": [
       "lock",
-      "enter"
-    ]
+      "enter",
+      "open",
+      "padlock",
+      "access"
+    ],
+    "category": "general"
   },
-  "upload": {},
+  "upload": {
+    "keywords": [
+      "import",
+      "send",
+      "file transfer"
+    ],
+    "category": "general"
+  },
   "x-circle": {
     "keywords": [
       "delete",
       "remove",
       "missing",
       "notification",
-      "fail"
-    ]
+      "fail",
+      "close",
+      "cancel",
+      "dismiss",
+      "clear",
+      "error"
+    ],
+    "category": "general"
   },
   "x": {
     "keywords": [
@@ -1653,236 +2501,228 @@
       "remove",
       "missing",
       "notification",
-      "fail"
-    ]
+      "fail",
+      "close",
+      "cancel",
+      "dismiss",
+      "clear"
+    ],
+    "category": "general"
   },
   "zoom-in": {
     "keywords": [
       "magnifier",
-      "increase"
-    ]
+      "increase",
+      "enlarge",
+      "plus"
+    ],
+    "category": "general"
   },
   "zoom-out": {
     "keywords": [
       "magnifier",
-      "decrease"
-    ]
+      "decrease",
+      "shrink",
+      "minus"
+    ],
+    "category": "general"
   },
   "git-branch": {
     "keywords": [
       "code",
       "version",
       "github",
-      "gitlub",
-      "pr"
-    ]
+      "gitlab",
+      "pr",
+      "repository",
+      "fork"
+    ],
+    "category": "git"
   },
   "git-commit": {
     "keywords": [
       "code",
       "version",
       "github",
-      "gitlub",
-      "pr"
-    ]
+      "gitlab",
+      "pr",
+      "repository",
+      "revision"
+    ],
+    "category": "git"
   },
   "git-merge": {
     "keywords": [
       "code",
       "version",
       "github",
-      "gitlub",
-      "pr"
-    ]
+      "gitlab",
+      "pr",
+      "branch",
+      "combine"
+    ],
+    "category": "git"
   },
   "git-pull-request": {
     "keywords": [
       "code",
       "version",
       "github",
-      "gitlub",
-      "pr"
-    ]
+      "gitlab",
+      "pr",
+      "merge request",
+      "review"
+    ],
+    "category": "git"
   },
   "location-pin": {
     "keywords": [
       "map",
       "navigation",
       "location",
-      "direction"
-    ]
+      "direction",
+      "map pin",
+      "marker",
+      "address",
+      "place"
+    ],
+    "category": "location"
   },
   "map": {
     "keywords": [
       "map",
       "navigation",
       "location",
-      "direction"
-    ]
+      "direction",
+      "route",
+      "travel"
+    ],
+    "category": "location"
   },
   "navigation-2": {
     "keywords": [
       "map",
       "navigation",
       "location",
-      "direction"
-    ]
+      "direction",
+      "gps",
+      "compass",
+      "position",
+      "directions",
+      "arrow"
+    ],
+    "category": "location"
   },
-  "navigation": {},
-  "apple": {
+  "navigation": {
     "keywords": [
-      "logo",
-      "brand"
-    ]
-  },
-  "dribbble": {
-    "keywords": [
-      "logo",
-      "brand",
-      "design"
-    ]
-  },
-  "facebook": {
-    "keywords": [
-      "logo",
-      "brand",
-      "social network"
-    ]
-  },
-  "figma": {
-    "keywords": [
-      "logo",
-      "brand",
-      "design"
-    ]
-  },
-  "framer": {
-    "keywords": [
-      "logo",
-      "brand",
-      "design"
-    ]
-  },
-  "github": {
-    "keywords": [
-      "logo",
-      "brand",
-      "code"
-    ]
-  },
-  "google": {
-    "keywords": [
-      "logo",
-      "brand"
-    ]
-  },
-  "instagram": {
-    "keywords": [
-      "logo",
-      "brand",
-      "social network"
-    ]
-  },
-  "linkedin": {
-    "keywords": [
-      "logo",
-      "brand",
-      "social network"
-    ]
-  },
-  "slack": {
-    "keywords": [
-      "logo",
-      "brand",
-      "chat",
-      "messages"
-    ]
-  },
-  "twitter": {
-    "keywords": [
-      "logo",
-      "brand",
-      "social network"
-    ]
-  },
-  "youtube": {
-    "keywords": [
-      "logo",
-      "brand",
-      "video",
-      "play",
-      "social network"
-    ]
+      "gps",
+      "compass",
+      "position",
+      "directions",
+      "arrow"
+    ],
+    "category": "location"
   },
   "fast-forward": {
     "keywords": [
       "music",
       "song",
       "skip",
-      "scrub"
-    ]
+      "scrub",
+      "seek",
+      "ahead"
+    ],
+    "category": "music"
   },
   "note-2": {
     "keywords": [
       "music",
-      "song"
-    ]
+      "song",
+      "audio",
+      "melody",
+      "sound"
+    ],
+    "category": "music"
   },
   "note": {
     "keywords": [
       "music",
-      "song"
-    ]
+      "song",
+      "audio",
+      "melody",
+      "sound"
+    ],
+    "category": "music"
   },
   "pause": {
     "keywords": [
       "music",
       "song",
-      "playback"
-    ]
+      "playback",
+      "media",
+      "video"
+    ],
+    "category": "music"
   },
   "play": {
     "keywords": [
       "music",
-      "song"
-    ]
+      "song",
+      "media",
+      "video",
+      "playback"
+    ],
+    "category": "music"
   },
   "repeat": {
     "keywords": [
       "music",
       "song",
-      "loop"
-    ]
+      "loop",
+      "replay"
+    ],
+    "category": "music"
   },
   "rewind": {
     "keywords": [
       "music",
       "song",
       "back",
-      "scrub"
-    ]
+      "scrub",
+      "seek",
+      "reverse"
+    ],
+    "category": "music"
   },
   "shuffle": {
     "keywords": [
       "music",
       "song",
       "mix",
-      "random"
-    ]
+      "random",
+      "randomize"
+    ],
+    "category": "music"
   },
   "skip-back": {
     "keywords": [
       "music",
       "song",
-      "previous"
-    ]
+      "previous",
+      "track",
+      "media"
+    ],
+    "category": "music"
   },
   "skip-forward": {
     "keywords": [
       "music",
       "song",
-      "next"
-    ]
+      "next",
+      "track",
+      "media"
+    ],
+    "category": "music"
   },
   "volume-high": {
     "keywords": [
@@ -1890,8 +2730,13 @@
       "song",
       "sound",
       "increase",
-      "volume"
-    ]
+      "volume",
+      "audio",
+      "speaker",
+      "loud",
+      "volume up"
+    ],
+    "category": "music"
   },
   "volume-low": {
     "keywords": [
@@ -1900,8 +2745,12 @@
       "sound",
       "decrease",
       "quiet",
-      "volume"
-    ]
+      "volume",
+      "audio",
+      "speaker",
+      "volume down"
+    ],
+    "category": "music"
   },
   "volume-x": {
     "keywords": [
@@ -1910,152 +2759,228 @@
       "sound",
       "decrease",
       "volume",
-      "mute"
-    ]
+      "mute",
+      "audio",
+      "speaker",
+      "silent",
+      "volume off"
+    ],
+    "category": "music"
   },
   "volume": {
     "keywords": [
       "music",
       "song",
       "sound",
-      "volume"
-    ]
+      "volume",
+      "audio",
+      "speaker"
+    ],
+    "category": "music"
   },
   "anchor": {
     "keywords": [
-      "link"
-    ]
+      "link",
+      "nautical",
+      "ship"
+    ],
+    "category": "object"
   },
   "beer": {
     "keywords": [
       "drink",
-      "alcohol"
-    ]
+      "alcohol",
+      "pint",
+      "pub"
+    ],
+    "category": "object"
   },
   "box": {
     "keywords": [
-      "package"
-    ]
+      "package",
+      "parcel",
+      "shipping"
+    ],
+    "category": "object"
   },
   "brain": {
     "keywords": [
       "smart",
       "intelligent",
-      "iq"
-    ]
+      "iq",
+      "mind",
+      "intelligence",
+      "thinking"
+    ],
+    "category": "object"
   },
   "bug": {
     "keywords": [
       "code",
       "error",
-      "insect"
-    ]
+      "insect",
+      "debug",
+      "issue"
+    ],
+    "category": "object"
   },
   "coffee": {
     "keywords": [
       "drink",
       "caffeine",
       "brew",
-      "morning"
-    ]
+      "morning",
+      "cup",
+      "cafe",
+      "mug"
+    ],
+    "category": "object"
   },
   "compass": {
     "keywords": [
       "navigation",
-      "safari"
-    ]
+      "safari",
+      "north",
+      "direction"
+    ],
+    "category": "object"
   },
   "eye-off": {
     "keywords": [
       "invisible",
       "hide",
-      "hidden"
-    ]
+      "hidden",
+      "visibility off",
+      "hide password"
+    ],
+    "category": "object"
   },
   "eye": {
     "keywords": [
       "show",
-      "display"
-    ]
+      "display",
+      "visible",
+      "view",
+      "preview",
+      "visibility"
+    ],
+    "category": "object"
   },
   "pac-man": {
     "keywords": [
       "arcade",
       "game",
-      "pacman"
-    ]
+      "pacman",
+      "retro",
+      "gaming"
+    ],
+    "category": "object"
   },
   "egg": {
     "keywords": [
       "easter",
       "food",
       "easteregg",
-      "chicken"
-    ]
+      "chicken",
+      "breakfast"
+    ],
+    "category": "object"
   },
   "film": {
     "keywords": [
       "movie",
-      "35mm"
-    ]
+      "35mm",
+      "cinema",
+      "video"
+    ],
+    "category": "object"
   },
   "flower": {
     "keywords": [
-      "plant"
-    ]
+      "plant",
+      "bloom",
+      "nature"
+    ],
+    "category": "object"
   },
   "glasses-round": {
     "keywords": [
       "sunglasses",
-      "lenon",
-      "harry potter"
-    ]
+      "lennon",
+      "harry potter",
+      "eyewear",
+      "spectacles"
+    ],
+    "category": "object"
   },
   "glasses-square": {
     "keywords": [
       "sunglasses",
       "wayfarer",
       "cool",
-      "blues"
-    ]
+      "blues",
+      "eyewear",
+      "spectacles"
+    ],
+    "category": "object"
   },
   "glasses": {
     "keywords": [
       "sunglasses",
-      "aviator"
-    ]
+      "aviator",
+      "eyewear",
+      "spectacles"
+    ],
+    "category": "object"
   },
   "leaf": {
     "keywords": [
-      "nature"
-    ]
+      "nature",
+      "eco",
+      "environment"
+    ],
+    "category": "object"
   },
   "lightbulb-2": {
     "keywords": [
       "idea",
-      "light"
-    ]
+      "light",
+      "bulb",
+      "inspiration",
+      "tip"
+    ],
+    "category": "object"
   },
   "lightbulb": {
     "keywords": [
-      "idea"
-    ]
+      "idea",
+      "bulb",
+      "inspiration",
+      "tip"
+    ],
+    "category": "object"
   },
   "martini-2": {
     "keywords": [
       "drink",
       "alcohol",
       "james bond",
-      "cocktail"
-    ]
+      "cocktail",
+      "bar",
+      "glass"
+    ],
+    "category": "object"
   },
   "martini": {
     "keywords": [
       "drink",
       "alcohol",
       "cocktail",
-      "james bond"
-    ]
+      "james bond",
+      "bar",
+      "glass"
+    ],
+    "category": "object"
   },
   "medal": {
     "keywords": [
@@ -2063,91 +2988,133 @@
       "first",
       "trophy",
       "victory",
-      "win"
-    ]
+      "win",
+      "achievement",
+      "winner"
+    ],
+    "category": "object"
   },
   "package": {
     "keywords": [
       "box",
-      "delivery"
-    ]
+      "delivery",
+      "parcel",
+      "shipping"
+    ],
+    "category": "object"
   },
   "pin": {
     "keywords": [
       "favorite",
       "save",
-      "location"
-    ]
+      "location",
+      "pushpin",
+      "thumbtack"
+    ],
+    "category": "object"
   },
   "pokeball": {
     "keywords": [
       "pokemon",
-      "game"
-    ]
+      "game",
+      "poke ball",
+      "gaming"
+    ],
+    "category": "object"
   },
   "suitcase": {
     "keywords": [
-      "travel"
-    ]
+      "travel",
+      "luggage",
+      "baggage"
+    ],
+    "category": "object"
   },
   "thumbs-down": {
     "keywords": [
       "rate",
-      "dislike"
-    ]
+      "dislike",
+      "downvote",
+      "negative"
+    ],
+    "category": "object"
   },
   "thumbs-up": {
     "keywords": [
       "rate",
       "like",
-      "love"
-    ]
+      "love",
+      "upvote",
+      "approve"
+    ],
+    "category": "object"
   },
   "tree-2": {
     "keywords": [
       "nature",
-      "plant"
-    ]
+      "plant",
+      "forest",
+      "outdoors"
+    ],
+    "category": "object"
   },
   "tree": {
     "keywords": [
       "nature",
       "plant",
-      "christmas"
-    ]
+      "christmas",
+      "forest",
+      "outdoors"
+    ],
+    "category": "object"
   },
   "triforce": {
     "keywords": [
       "zelda",
       "triangle",
-      "link"
-    ]
+      "link",
+      "gaming"
+    ],
+    "category": "object"
   },
   "trophy": {
     "keywords": [
       "award",
       "first",
-      "victory"
-    ]
+      "victory",
+      "cup",
+      "winner",
+      "champion"
+    ],
+    "category": "object"
   },
   "wine": {
     "keywords": [
       "drink",
-      "alcohol"
-    ]
+      "alcohol",
+      "glass"
+    ],
+    "category": "object"
   },
   "briefcase": {
     "keywords": [
       "travel",
-      "work"
-    ]
+      "work",
+      "business",
+      "job",
+      "portfolio"
+    ],
+    "category": "profession"
   },
   "code": {
     "keywords": [
       "profession",
       "developer",
-      "programming"
-    ]
+      "programming",
+      "syntax",
+      "brackets"
+    ],
+    "category": "profession"
   },
   "cross": {
     "keywords": [
@@ -2156,45 +3123,67 @@
       "medic",
       "medicine",
       "hospice",
-      "hospital"
-    ]
+      "hospital",
+      "medical",
+      "health",
+      "first aid"
+    ],
+    "category": "profession"
   },
   "database": {
     "keywords": [
       "profession",
       "storage",
       "devops",
-      "tech"
-    ]
+      "tech",
+      "data",
+      "sql"
+    ],
+    "category": "profession"
   },
   "design": {
     "keywords": [
       "profession",
-      "illustration"
-    ]
+      "illustration",
+      "pen tool",
+      "vector",
+      "nib"
+    ],
+    "category": "profession"
   },
   "law": {
     "keywords": [
       "profession",
       "lawyer",
-      "judge"
-    ]
+      "judge",
+      "scales",
+      "justice",
+      "balance"
+    ],
+    "category": "profession"
   },
   "pill": {
     "keywords": [
       "profession",
       "doctor",
       "bacteria",
-      "antibiotic"
-    ]
+      "antibiotic",
+      "medicine",
+      "medication",
+      "pharmacy"
+    ],
+    "category": "profession"
   },
   "server": {
     "keywords": [
       "profession",
       "devops",
       "developer",
-      "programming"
-    ]
+      "programming",
+      "hosting",
+      "backend"
+    ],
+    "category": "profession"
   },
   "terminal": {
     "keywords": [
@@ -2203,8 +3192,13 @@
       "development",
       "developer",
       "coding",
-      "devops"
-    ]
+      "devops",
+      "console",
+      "shell",
+      "command line",
+      "cli"
+    ],
+    "category": "profession"
   },
   "vaccine": {
     "keywords": [
@@ -2214,8 +3208,12 @@
       "shot",
       "doctor",
       "virus",
-      "viral"
-    ]
+      "viral",
+      "syringe",
+      "injection",
+      "needle"
+    ],
+    "category": "profession"
   },
   "card-2": {
     "keywords": [
@@ -2223,8 +3221,12 @@
       "money",
       "amex",
       "diners",
-      "mastercard"
-    ]
+      "mastercard",
+      "credit card",
+      "debit card",
+      "billing"
+    ],
+    "category": "shopping"
   },
   "card": {
     "keywords": [
@@ -2232,8 +3234,12 @@
       "money",
       "amex",
       "diners",
-      "mastercard"
-    ]
+      "mastercard",
+      "credit card",
+      "debit card",
+      "billing"
+    ],
+    "category": "shopping"
   },
   "coin-stack": {
     "keywords": [
@@ -2241,47 +3247,68 @@
       "money",
       "cash",
       "dollar",
-      "coins"
-    ]
+      "coins",
+      "currency",
+      "finance"
+    ],
+    "category": "shopping"
   },
   "coin": {
     "keywords": [
       "payment",
       "money",
       "dollar",
-      "currency"
-    ]
+      "currency",
+      "finance"
+    ],
+    "category": "shopping"
   },
   "dollar-sign": {
     "keywords": [
       "payment",
       "money",
       "currency",
-      "dollar"
-    ]
+      "dollar",
+      "price",
+      "cost",
+      "usd"
+    ],
+    "category": "shopping"
   },
   "shopping-bag": {
     "keywords": [
       "payment",
       "money",
       "cart",
-      "buy"
-    ]
+      "buy",
+      "checkout",
+      "store",
+      "purchase"
+    ],
+    "category": "shopping"
   },
   "shopping-basket": {
     "keywords": [
       "payment",
       "money",
       "cart",
-      "buy"
-    ]
+      "buy",
+      "checkout",
+      "store",
+      "purchase"
+    ],
+    "category": "shopping"
   },
   "shopping-cart": {
     "keywords": [
       "payment",
       "money",
-      "basket"
-    ]
+      "basket",
+      "checkout",
+      "store",
+      "purchase"
+    ],
+    "category": "shopping"
   },
   "baseball": {
     "keywords": [
@@ -2289,8 +3316,11 @@
       "exercise",
       "athlete",
       "bat",
-      "base"
-    ]
+      "base",
+      "ball",
+      "mlb"
+    ],
+    "category": "sports"
   },
   "basketball": {
     "keywords": [
@@ -2298,8 +3328,10 @@
       "exercise",
       "athlete",
       "nba",
-      "ball"
-    ]
+      "ball",
+      "hoops"
+    ],
+    "category": "sports"
   },
   "bicycle": {
     "keywords": [
@@ -2308,8 +3340,11 @@
       "athlete",
       "riding",
       "race",
-      "bike"
-    ]
+      "bike",
+      "cycling",
+      "cyclist"
+    ],
+    "category": "sports"
   },
   "bike": {
     "keywords": [
@@ -2317,22 +3352,31 @@
       "exercise",
       "athlete",
       "riding",
-      "race"
-    ]
+      "race",
+      "cycling",
+      "cyclist",
+      "bicycle"
+    ],
+    "category": "sports"
   },
   "boomerang": {
     "keywords": [
       "exercise",
       "throw",
-      "return"
-    ]
+      "return",
+      "sport"
+    ],
+    "category": "sports"
   },
   "bowling": {
     "keywords": [
       "sport",
       "game",
-      "flinstones"
-    ]
+      "flintstones",
+      "ball",
+      "pins"
+    ],
+    "category": "sports"
   },
   "boxing": {
     "keywords": [
@@ -2341,8 +3385,10 @@
       "athlete",
       "fighting",
       "punching",
-      "glove"
-    ]
+      "glove",
+      "boxing glove"
+    ],
+    "category": "sports"
   },
   "football": {
     "keywords": [
@@ -2351,16 +3397,21 @@
       "athlete",
       "rugby",
       "ball",
-      "american football"
-    ]
+      "american football",
+      "nfl"
+    ],
+    "category": "sports"
   },
   "golf": {
     "keywords": [
       "sport",
       "exercise",
       "athlete",
-      "tee"
-    ]
+      "tee",
+      "hole",
+      "flag"
+    ],
+    "category": "sports"
   },
   "rugby": {
     "keywords": [
@@ -2368,8 +3419,10 @@
       "exercise",
       "athlete",
       "football",
-      "ball"
-    ]
+      "ball",
+      "oval"
+    ],
+    "category": "sports"
   },
   "running": {
     "keywords": [
@@ -2377,30 +3430,40 @@
       "exercise",
       "athlete",
       "race",
-      "dash"
-    ]
+      "dash",
+      "jogging",
+      "fitness"
+    ],
+    "category": "sports"
   },
   "skateboard-2": {
     "keywords": [
       "sport",
       "exercise",
-      "skater"
-    ]
+      "skater",
+      "skating"
+    ],
+    "category": "sports"
   },
   "skateboard": {
     "keywords": [
       "sport",
       "exercise",
-      "skater"
-    ]
+      "skater",
+      "skating"
+    ],
+    "category": "sports"
   },
   "sneaker": {
     "keywords": [
       "sport",
       "exercise",
       "athlete",
-      "running"
-    ]
+      "running",
+      "shoe",
+      "footwear"
+    ],
+    "category": "sports"
   },
   "soccer-2": {
     "keywords": [
@@ -2408,8 +3471,11 @@
       "exercise",
       "athlete",
       "football",
-      "kick"
-    ]
+      "kick",
+      "football ball",
+      "futbol"
+    ],
+    "category": "sports"
   },
   "soccer": {
     "keywords": [
@@ -2418,8 +3484,11 @@
       "athlete",
       "football",
       "kick",
-      "ball"
-    ]
+      "ball",
+      "football ball",
+      "futbol"
+    ],
+    "category": "sports"
   },
   "swimming": {
     "keywords": [
@@ -2428,32 +3497,43 @@
       "athlete",
       "race",
       "sea",
-      "pool"
-    ]
+      "pool",
+      "water",
+      "swimmer"
+    ],
+    "category": "sports"
   },
   "table-tennis": {
     "keywords": [
       "sport",
       "exercise",
       "athlete",
-      "racket"
-    ]
+      "racket",
+      "ping pong",
+      "paddle"
+    ],
+    "category": "sports"
   },
   "tennis": {
     "keywords": [
       "sport",
       "exercise",
       "athlete",
-      "ball"
-    ]
+      "ball",
+      "racket",
+      "court"
+    ],
+    "category": "sports"
   },
   "volleyball": {
     "keywords": [
       "sport",
       "exercise",
       "athlete",
-      "ball"
-    ]
+      "ball",
+      "beach"
+    ],
+    "category": "sports"
   },
   "weight": {
     "keywords": [
@@ -2461,8 +3541,12 @@
       "exercise",
       "athlete",
       "barbell",
-      "gym"
-    ]
+      "gym",
+      "fitness",
+      "dumbbell",
+      "workout"
+    ],
+    "category": "sports"
   },
   "user-check": {
     "keywords": [
@@ -2471,112 +3555,168 @@
       "complete",
       "add",
       "sign up",
-      "success"
-    ]
+      "success",
+      "profile",
+      "account",
+      "avatar",
+      "verified",
+      "approved"
+    ],
+    "category": "user"
   },
   "user-minus": {
     "keywords": [
       "person",
       "customer",
       "remove",
-      "delete"
-    ]
+      "delete",
+      "profile",
+      "account",
+      "avatar"
+    ],
+    "category": "user"
   },
   "user-plus": {
     "keywords": [
       "person",
       "customer",
       "add",
-      "create"
-    ]
+      "create",
+      "profile",
+      "account",
+      "avatar",
+      "invite",
+      "register"
+    ],
+    "category": "user"
   },
   "user-x": {
     "keywords": [
       "person",
       "customer",
       "delete",
-      "remove"
-    ]
+      "remove",
+      "profile",
+      "account",
+      "avatar",
+      "block"
+    ],
+    "category": "user"
   },
   "user": {
     "keywords": [
       "person",
-      "customer"
-    ]
+      "customer",
+      "profile",
+      "account",
+      "avatar"
+    ],
+    "category": "user"
   },
   "users": {
     "keywords": [
       "person",
       "customer",
       "people",
-      "group"
-    ]
+      "group",
+      "profile",
+      "account",
+      "avatar",
+      "team",
+      "members"
+    ],
+    "category": "user"
   },
   "bus": {
     "keywords": [
       "vehicle",
       "driving",
       "wheels",
-      "driver"
-    ]
+      "driver",
+      "public transport",
+      "transit"
+    ],
+    "category": "vehicle"
   },
   "car": {
     "keywords": [
       "vehicle",
       "driving",
-      "wheels"
-    ]
+      "wheels",
+      "automobile",
+      "transport"
+    ],
+    "category": "vehicle"
   },
   "pickup": {
     "keywords": [
       "vehicle",
       "driving",
       "truck",
-      "wheels"
-    ]
+      "wheels",
+      "pickup truck"
+    ],
+    "category": "vehicle"
   },
   "plane": {
     "keywords": [
       "vehicle",
       "flying",
       "sky",
-      "pilot"
-    ]
+      "pilot",
+      "airplane",
+      "flight",
+      "travel"
+    ],
+    "category": "vehicle"
   },
   "train": {
     "keywords": [
       "vehicle",
       "riding",
-      "track"
-    ]
+      "track",
+      "railway",
+      "metro"
+    ],
+    "category": "vehicle"
   },
   "truck": {
     "keywords": [
       "vehicle",
       "driving",
-      "transport"
-    ]
+      "transport",
+      "delivery",
+      "shipping"
+    ],
+    "category": "vehicle"
   },
   "van": {
     "keywords": [
       "vehicle",
       "driving",
-      "transport"
-    ]
+      "transport",
+      "delivery",
+      "cargo"
+    ],
+    "category": "vehicle"
   },
   "cloud-sun": {
     "keywords": [
       "weather",
       "forecast",
-      "sunny"
-    ]
+      "sunny",
+      "partly cloudy"
+    ],
+    "category": "weather"
   },
   "cloud": {
     "keywords": [
       "weather",
       "forecast",
-      "cloudy"
-    ]
+      "cloudy",
+      "overcast"
+    ],
+    "category": "weather"
   },
   "moon": {
     "keywords": [
@@ -2587,46 +3727,174 @@
       "focus",
       "clear",
       "evening",
-      "dark"
-    ]
+      "dark",
+      "dark mode",
+      "crescent"
+    ],
+    "category": "weather"
   },
   "rain": {
     "keywords": [
       "weather",
       "forecast",
       "storm",
-      "cloud"
-    ]
+      "cloud",
+      "rainy",
+      "shower"
+    ],
+    "category": "weather"
   },
   "snow": {
     "keywords": [
       "weather",
       "forecast",
       "cold",
-      "cloud"
-    ]
+      "cloud",
+      "winter",
+      "snowfall"
+    ],
+    "category": "weather"
   },
   "sun": {
     "keywords": [
       "weather",
       "forecast",
       "clear",
-      "sunny"
-    ]
+      "sunny",
+      "light mode",
+      "brightness",
+      "day"
+    ],
+    "category": "weather"
   },
   "thunderstorm": {
     "keywords": [
       "weather",
       "forecast",
-      "storm"
-    ]
+      "storm",
+      "lightning",
+      "thunder",
+      "bolt"
+    ],
+    "category": "weather"
   },
   "wind": {
     "keywords": [
       "weather",
       "forecast",
       "blow",
-      "cold"
-    ]
+      "cold",
+      "windy",
+      "breeze"
+    ],
+    "category": "weather"
+  },
+  "spline-chart-down-2": {
+    "keywords": [
+      "math",
+      "graph",
+      "stocks",
+      "decrease",
+      "analytics",
+      "trend down",
+      "trending down",
+      "decline",
+      "curve",
+      "chart spline"
+    ],
+    "category": "chart"
+  },
+  "spline-chart-down": {
+    "keywords": [
+      "math",
+      "graph",
+      "stocks",
+      "decrease",
+      "analytics",
+      "trend down",
+      "trending down",
+      "decline",
+      "curve",
+      "chart spline"
+    ],
+    "category": "chart"
+  },
+  "spline-chart-up-2": {
+    "keywords": [
+      "math",
+      "graph",
+      "stocks",
+      "increase",
+      "analytics",
+      "trend up",
+      "trending up",
+      "growth",
+      "curve",
+      "chart spline"
+    ],
+    "category": "chart"
+  },
+  "spline-chart-up": {
+    "keywords": [
+      "math",
+      "graph",
+      "stocks",
+      "increase",
+      "analytics",
+      "trend up",
+      "trending up",
+      "growth",
+      "curve",
+      "chart spline"
+    ],
+    "category": "chart"
+  },
+  "square-dashed-plus": {
+    "keywords": [
+      "math",
+      "more",
+      "add",
+      "addition",
+      "create",
+      "add square",
+      "placeholder"
+    ],
+    "category": "general"
+  },
+  "cards": {
+    "keywords": [
+      "playing",
+      "deck",
+      "hand",
+      "playing cards",
+      "poker",
+      "game"
+    ],
+    "category": "object"
+  },
+  "crown": {
+    "keywords": [
+      "royal",
+      "premium",
+      "king",
+      "queen",
+      "vip",
+      "royalty",
+      "pro"
+    ],
+    "category": "object"
+  },
+  "sunset": {
+    "keywords": [
+      "weather",
+      "forecast",
+      "sunny",
+      "evening",
+      "sunrise",
+      "dusk",
+      "dawn",
+      "horizon"
+    ],
+    "category": "weather"
   }
 }

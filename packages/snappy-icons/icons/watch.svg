@@ -1,37 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
-  <rect
-    x="6"
-    y="6"
-    width="12"
-    height="12"
-    rx="6"
-    stroke="black"
-    stroke-width="2"
-  />
-  <path
-    d="M8 16.5L8.82598 20.2169C8.92766 20.6745 9.33347 21 9.80217 21H14.1978C14.6665 21 15.0723 20.6745 15.174 20.2169L16 16.5"
-    stroke="black"
-    stroke-width="2"
-    stroke-linecap="round"
-  />
-  <path
-    d="M16 7.5L15.174 3.78307C15.0723 3.32553 14.6665 3 14.1978 3L9.80217 3C9.33347 3 8.92766 3.32553 8.82598 3.78307L8 7.5"
-    stroke="black"
-    stroke-width="2"
-    stroke-linecap="round"
-  />
-  <path
-    d="M12 12L13.5 13.5"
-    stroke="black"
-    stroke-width="2"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
-  <path
-    d="M12 12L12 9"
-    stroke="black"
-    stroke-width="2"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="6" y="6" width="12" height="12" rx="6" stroke-width="2" stroke="black"/>
+<path d="M8 16.5L8.82598 20.2169C8.92766 20.6745 9.33347 21 9.80217 21H14.1978C14.6665 21 15.0723 20.6745 15.174 20.2169L16 16.5" stroke-width="2" stroke-linecap="round" stroke="black"/>
+<path d="M16 7.5L15.174 3.78307C15.0723 3.32553 14.6665 3 14.1978 3L9.80217 3C9.33347 3 8.92766 3.32553 8.82598 3.78307L8 7.5" stroke-width="2" stroke-linecap="round" stroke="black"/>
+<path d="M12 12L13.5 13.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path d="M12 12L12 9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
 </svg>

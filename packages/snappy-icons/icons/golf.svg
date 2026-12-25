@@ -1,23 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
-  <path
-    d="M14 15.0743C18.008 15.3775 21 16.5723 21 18C21 19.6569 16.9706 21 12 21C7.02944 21 3 19.6569 3 18C3 16.5723 5.99202 15.3775 10 15.0743"
-    stroke="black"
-    stroke-width="2"
-    stroke-linecap="round"
-  />
-  <path
-    d="M14 17L14 3"
-    stroke="black"
-    stroke-width="2"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
-  <path
-    d="M14 10L6 7L14 3V10Z"
-    stroke="black"
-    stroke-width="2"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
-  <ellipse cx="14" cy="18" rx="3" ry="1" fill="black" />
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M14 15.0743C18.008 15.3775 21 16.5723 21 18C21 19.6569 16.9706 21 12 21C7.02944 21 3 19.6569 3 18C3 16.5723 5.99202 15.3775 10 15.0743" stroke-width="2" stroke-linecap="round" stroke="black"/>
+<path d="M14 17V3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path d="M14 10L6 7L14 3V10Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path d="M14 19C15.6569 19 17 18.5523 17 18C17 17.4477 15.6569 17 14 17C12.3431 17 11 17.4477 11 18C11 18.5523 12.3431 19 14 19Z" fill="black"/>
 </svg>

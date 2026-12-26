@@ -107,6 +107,8 @@ Breaking changes:
 - The package omits brand logos. Replace imports of `apple`, `dribbble`,
   `facebook`, `figma`, `framer`, `github`, `google`, `instagram`, `linkedin`,
   `slack`, `twitter` and `youtube` with your own assets.
+- Some icons have new names: `law` is `scale`, `design` is `pen-tool`,
+  `vaccine` is `syringe` and `cross` is `medical-cross`.
 - The package has no default export.
 - Icons render `Svg` without a wrapping `View`.
 - The unused `filled` and `containerStyle` props are gone.

@@ -3112,21 +3112,19 @@
       "job",
       "portfolio"
     ],
-    "category": "profession"
+    "category": "object"
   },
   "code": {
     "keywords": [
-      "profession",
       "developer",
       "programming",
       "syntax",
       "brackets"
     ],
-    "category": "profession"
+    "category": "general"
   },
-  "cross": {
+  "medical-cross": {
     "keywords": [
-      "profession",
       "doctor",
       "medic",
       "medicine",
@@ -3136,43 +3134,47 @@
       "health",
       "first aid"
     ],
-    "category": "profession"
+    "category": "object"
   },
   "database": {
     "keywords": [
-      "profession",
       "storage",
       "devops",
       "tech",
       "data",
       "sql"
     ],
-    "category": "profession"
+    "category": "general"
   },
-  "design": {
+  "pen-tool": {
     "keywords": [
-      "profession",
+      "design",
+      "designer",
       "illustration",
-      "pen tool",
       "vector",
-      "nib"
+      "nib",
+      "bezier",
+      "draw"
     ],
-    "category": "profession"
+    "category": "object"
   },
-  "law": {
+  "scale": {
     "keywords": [
-      "profession",
+      "law",
+      "legal",
       "lawyer",
       "judge",
+      "court",
       "scales",
       "justice",
-      "balance"
+      "balance",
+      "compare",
+      "weigh"
     ],
-    "category": "profession"
+    "category": "object"
   },
   "pill": {
     "keywords": [
-      "profession",
       "doctor",
       "bacteria",
       "antibiotic",
@@ -3180,22 +3182,20 @@
       "medication",
       "pharmacy"
     ],
-    "category": "profession"
+    "category": "object"
   },
   "server": {
     "keywords": [
-      "profession",
       "devops",
       "developer",
       "programming",
       "hosting",
       "backend"
     ],
-    "category": "profession"
+    "category": "device"
   },
   "terminal": {
     "keywords": [
-      "profession",
       "programming",
       "development",
       "developer",
@@ -3206,22 +3206,22 @@
       "command line",
       "cli"
     ],
-    "category": "profession"
+    "category": "general"
   },
-  "vaccine": {
+  "syringe": {
     "keywords": [
-      "profession",
-      "pandemic",
       "vaccine",
+      "vaccination",
+      "pandemic",
       "shot",
       "doctor",
+      "medical",
       "virus",
       "viral",
-      "syringe",
       "injection",
       "needle"
     ],
-    "category": "profession"
+    "category": "object"
   },
   "card-2": {
     "keywords": [
@@ -3887,9 +3887,7 @@
       "forecast",
       "sunny",
       "evening",
-      "sunrise",
       "dusk",
-      "dawn",
       "horizon"
     ],
     "category": "weather"
@@ -4423,5 +4421,116 @@
       "craps"
     ],
     "category": "object"
+  },
+  "building": {
+    "keywords": [
+      "office",
+      "company",
+      "business",
+      "organization",
+      "work",
+      "apartment",
+      "hotel",
+      "tower"
+    ],
+    "category": "building"
+  },
+  "calendar-days": {
+    "keywords": [
+      "event",
+      "schedule",
+      "date",
+      "appointment",
+      "month",
+      "days",
+      "planner"
+    ],
+    "category": "calendar"
+  },
+  "headset": {
+    "keywords": [
+      "support",
+      "customer service",
+      "help",
+      "call center",
+      "headphones",
+      "microphone",
+      "audio",
+      "gaming"
+    ],
+    "category": "device"
+  },
+  "robot-message": {
+    "keywords": [
+      "bot",
+      "chatbot",
+      "ai",
+      "artificial intelligence",
+      "assistant",
+      "agent",
+      "chat",
+      "message",
+      "support"
+    ],
+    "category": "device"
+  },
+  "share-2": {
+    "keywords": [
+      "social",
+      "network",
+      "connect",
+      "nodes",
+      "send",
+      "link"
+    ],
+    "category": "general"
+  },
+  "flame": {
+    "keywords": [
+      "fire",
+      "hot",
+      "burn",
+      "heat",
+      "trending",
+      "popular",
+      "streak"
+    ],
+    "category": "object"
+  },
+  "wand-sparkles": {
+    "keywords": [
+      "magic",
+      "wizard",
+      "ai",
+      "generate",
+      "enhance",
+      "automatic",
+      "sparkle",
+      "effects"
+    ],
+    "category": "object"
+  },
+  "wand": {
+    "keywords": [
+      "magic",
+      "wizard",
+      "magician",
+      "spell",
+      "trick",
+      "automatic"
+    ],
+    "category": "object"
+  },
+  "sunrise": {
+    "keywords": [
+      "weather",
+      "forecast",
+      "sunny",
+      "morning",
+      "dawn",
+      "daybreak",
+      "horizon"
+    ],
+    "category": "weather"
   }
 }

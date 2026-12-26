@@ -104,6 +104,8 @@ Install `snappy-icons`, then update the imports:
 
 Breaking changes:
 
+- Some icons have new names: `law` is `scale`, `design` is `pen-tool`,
+  `vaccine` is `syringe` and `cross` is `medical-cross`.
 - The package has no default export.
 - Icons render `Svg` without a wrapping `View`.
 - The unused `filled` and `containerStyle` props are gone.

@@ -2,10 +2,31 @@ import type { IconName } from 'snappy-icons';
 
 export interface Release {
   version: string;
-  sections: { title: 'New' | 'Updated' | 'Removed'; text?: string; icons?: IconName[] }[];
+  sections: { title: 'New' | 'Updated' | 'Renamed' | 'Removed'; text?: string; icons?: IconName[] }[];
 }
 
 export const releases: Release[] = [
+  {
+    version: 'v0.2.0',
+    sections: [
+      {
+        title: 'New',
+        icons: [
+          'building', 'calendar-days', 'flame', 'headset', 'robot-message', 'share-2',
+          'sunrise', 'wand', 'wand-sparkles',
+        ],
+      },
+      {
+        title: 'Updated',
+        text: 'Redrew the sunset, moon and brain, and polished a few details.',
+        icons: ['sunset', 'moon', 'brain', 'droplet', 'layout-list', 'user-check'],
+      },
+      {
+        title: 'Renamed',
+        text: 'law is now scale, design is pen-tool, vaccine is syringe and cross is medical-cross. The old names no longer work, and Snappy shows question-circle for them.',
+      },
+    ],
+  },
   {
     version: 'v0.1.2',
     sections: [

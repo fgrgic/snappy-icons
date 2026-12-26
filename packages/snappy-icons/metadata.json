@@ -4122,5 +4122,306 @@
       "badge"
     ],
     "category": "object"
+  },
+  "game-controller-2": {
+    "keywords": [
+      "device",
+      "gaming",
+      "playstation",
+      "xbox",
+      "nintendo",
+      "gamepad",
+      "joystick",
+      "console"
+    ],
+    "category": "device"
+  },
+  "robot": {
+    "keywords": [
+      "bot",
+      "ai",
+      "artificial intelligence",
+      "assistant",
+      "chatbot",
+      "agent",
+      "automation",
+      "machine",
+      "android"
+    ],
+    "category": "device"
+  },
+  "layout-dashboard-2": {
+    "keywords": [
+      "layout",
+      "dashboard",
+      "panels",
+      "widgets",
+      "admin",
+      "overview",
+      "view",
+      "header",
+      "hero"
+    ],
+    "category": "general"
+  },
+  "layout-dashboard-3": {
+    "keywords": [
+      "layout",
+      "dashboard",
+      "panels",
+      "widgets",
+      "admin",
+      "overview",
+      "view",
+      "sidebar",
+      "columns"
+    ],
+    "category": "general"
+  },
+  "layout-dashboard": {
+    "keywords": [
+      "layout",
+      "dashboard",
+      "panels",
+      "widgets",
+      "admin",
+      "overview",
+      "view",
+      "masonry",
+      "bento"
+    ],
+    "category": "general"
+  },
+  "layout-grid-circles-plus": {
+    "keywords": [
+      "layout",
+      "grid",
+      "circles",
+      "dots",
+      "apps",
+      "add",
+      "new",
+      "create",
+      "widget"
+    ],
+    "category": "general"
+  },
+  "layout-grid-plus": {
+    "keywords": [
+      "layout",
+      "grid",
+      "squares",
+      "tiles",
+      "apps",
+      "add",
+      "new",
+      "create",
+      "widget"
+    ],
+    "category": "general"
+  },
+  "layout-list": {
+    "keywords": [
+      "layout",
+      "list",
+      "rows",
+      "items",
+      "feed",
+      "thumbnails",
+      "details",
+      "view"
+    ],
+    "category": "general"
+  },
+  "layout-shapes": {
+    "keywords": [
+      "layout",
+      "shapes",
+      "components",
+      "elements",
+      "categories",
+      "apps",
+      "circle",
+      "square",
+      "diamond",
+      "plus"
+    ],
+    "category": "general"
+  },
+  "loading-2": {
+    "keywords": [
+      "circle",
+      "spinner",
+      "progress",
+      "wait",
+      "loader",
+      "arc"
+    ],
+    "category": "general"
+  },
+  "rotate-2": {
+    "keywords": [
+      "rotate left",
+      "counterclockwise",
+      "anticlockwise",
+      "rotate ccw",
+      "undo",
+      "reset",
+      "restore",
+      "history",
+      "turn"
+    ],
+    "category": "general"
+  },
+  "rotate": {
+    "keywords": [
+      "rotate right",
+      "clockwise",
+      "rotate cw",
+      "redo",
+      "reload",
+      "refresh",
+      "restart",
+      "turn"
+    ],
+    "category": "general"
+  },
+  "sparkle": {
+    "keywords": [
+      "star",
+      "shine",
+      "ai",
+      "magic",
+      "glitter",
+      "twinkle",
+      "new",
+      "highlight"
+    ],
+    "category": "general"
+  },
+  "sparkles": {
+    "keywords": [
+      "stars",
+      "shine",
+      "ai",
+      "magic",
+      "generate",
+      "glitter",
+      "twinkle",
+      "new",
+      "clean"
+    ],
+    "category": "general"
+  },
+  "dice-1": {
+    "keywords": [
+      "die",
+      "one",
+      "1",
+      "roll",
+      "random",
+      "chance",
+      "luck",
+      "game",
+      "board game",
+      "casino",
+      "gambling"
+    ],
+    "category": "object"
+  },
+  "dice-2": {
+    "keywords": [
+      "die",
+      "two",
+      "2",
+      "roll",
+      "random",
+      "chance",
+      "luck",
+      "game",
+      "board game",
+      "casino",
+      "gambling"
+    ],
+    "category": "object"
+  },
+  "dice-3": {
+    "keywords": [
+      "die",
+      "three",
+      "3",
+      "roll",
+      "random",
+      "chance",
+      "luck",
+      "game",
+      "board game",
+      "casino",
+      "gambling"
+    ],
+    "category": "object"
+  },
+  "dice-4": {
+    "keywords": [
+      "die",
+      "four",
+      "4",
+      "roll",
+      "random",
+      "chance",
+      "luck",
+      "game",
+      "board game",
+      "casino",
+      "gambling"
+    ],
+    "category": "object"
+  },
+  "dice-5": {
+    "keywords": [
+      "die",
+      "five",
+      "5",
+      "roll",
+      "random",
+      "chance",
+      "luck",
+      "game",
+      "board game",
+      "casino",
+      "gambling"
+    ],
+    "category": "object"
+  },
+  "dice-6": {
+    "keywords": [
+      "die",
+      "six",
+      "6",
+      "roll",
+      "random",
+      "chance",
+      "luck",
+      "game",
+      "board game",
+      "casino",
+      "gambling"
+    ],
+    "category": "object"
+  },
+  "dices": {
+    "keywords": [
+      "die",
+      "roll",
+      "random",
+      "chance",
+      "luck",
+      "game",
+      "board game",
+      "casino",
+      "gambling",
+      "craps"
+    ],
+    "category": "object"
   }
 }

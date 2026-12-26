@@ -1,8 +1,8 @@
 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M19.5 10H15.5" stroke-width="2" stroke-linecap="round" stroke="black"/>
-<path d="M19.5 10V6" stroke-width="2" stroke-linecap="round" stroke="black"/>
-<path d="M18.7101 10C17.8496 7.10851 15.171 5 12 5C8.82899 5 6.15044 7.10851 5.28989 10" stroke-width="2" stroke-linecap="round" stroke="black"/>
-<path d="M5 14H9" stroke-width="2" stroke-linecap="round" stroke="black"/>
-<path d="M5 14V18" stroke-width="2" stroke-linecap="round" stroke="black"/>
-<path d="M5.78987 14C6.65042 16.8915 9.32897 19 12.5 19C15.671 19 18.3496 16.8915 19.2101 14" stroke-width="2" stroke-linecap="round" stroke="black"/>
+<path d="M21 12C21 9.61305 20.0518 7.32387 18.364 5.63604C16.6761 3.94821 14.3869 3 12 3C9.48395 3.00947 6.80897 4.25122 5 6L3 8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path d="M3 8H7" stroke-width="2" stroke-linecap="round" stroke="black"/>
+<path d="M3 8V4" stroke-width="2" stroke-linecap="round" stroke="black"/>
+<path d="M3 12C3 14.3869 3.94821 16.6761 5.63604 18.364C7.32387 20.0518 9.61305 21 12 21C14.516 20.9905 17.191 19.7488 19 18L21 16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path d="M21 16H17" stroke-width="2" stroke-linecap="round" stroke="black"/>
+<path d="M21 16V20" stroke-width="2" stroke-linecap="round" stroke="black"/>
 </svg>

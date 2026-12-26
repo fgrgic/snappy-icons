@@ -43,7 +43,7 @@
     },
     "packages/snappy-icons": {
       "name": "snappy-icons",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "devDependencies": {
         "@types/react": "^19.3.0",
         "oxlint": "^1.0.0",

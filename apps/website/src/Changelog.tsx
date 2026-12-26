@@ -10,7 +10,7 @@ export const Changelog = () => (
         {release.sections.map((section) => (
           <div key={section.title}>
             <h3>{section.title}</h3>
-            <p>{section.text}</p>
+            {section.text && <p>{section.text}</p>}
             {section.icons && (
               <div className='icon-row'>
                 {section.icons.map((name) => (
